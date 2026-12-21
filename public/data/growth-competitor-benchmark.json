@@ -1,0 +1,139 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "AfterQuery",
+      "domain": "afterquery.com",
+      "visits": 2010000,
+      "mom": 21.1,
+      "search": 10.7,
+      "direct": 56.8,
+      "source": "https://vaneform.com/e/afterquery-com",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Outlier",
+      "domain": "outlier.ai",
+      "visits": 14470000,
+      "mom": 39.5,
+      "search": 14.3,
+      "direct": 47.1,
+      "source": "https://vaneform.com/e/outlier-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Scale's expert network: 'expert network for PhDs, researchers and domain professionals' doing AI training work; no public pricing."
+    },
+    {
+      "name": "Mercor",
+      "domain": "mercor.com",
+      "visits": 18510000,
+      "mom": 30.65,
+      "search": 10.4,
+      "direct": 52.4,
+      "source": "https://vaneform.com/e/mercor-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI-powered expert/talent marketplace 'organizing human intelligence to power the AI economy'; site 403s plain fetch, positioning taken from Vaneform's crawl snippet; no public pricing."
+    },
+    {
+      "name": "micro1",
+      "domain": "micro1.ai",
+      "visits": 9030000,
+      "mom": 21.48,
+      "search": 10.4,
+      "direct": 46.8,
+      "source": "https://vaneform.com/e/micro1-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "'Data lab to train frontier models & evaluate agents'; AI-recruiter style expert sourcing; no public pricing."
+    },
+    {
+      "name": "Turing",
+      "domain": "turing.com",
+      "visits": 3070000,
+      "mom": 2.39,
+      "search": 14.7,
+      "direct": 52.2,
+      "source": "https://vaneform.com/e/turing-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI-talent cloud turned LLM/post-training data provider; talent-side homepage titled 'Turing Talents | Top Compensation & Flexible Remote Work'; no public pricing."
+    },
+    {
+      "name": "Alignerr (Labelbox)",
+      "domain": "alignerr.com",
+      "visits": 2630000,
+      "mom": 3.66,
+      "search": 15.8,
+      "direct": 55.3,
+      "source": "https://vaneform.com/e/alignerr-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Labelbox-powered expert network; contractor-facing pitch 'Earn money while training AI models from home on your own time'; no public pricing."
+    },
+    {
+      "name": "Toloka",
+      "domain": "toloka.ai",
+      "visits": 1940000,
+      "mom": -15.05,
+      "search": 12.7,
+      "direct": 61.1,
+      "source": "https://vaneform.com/e/toloka-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "'Training data for AI agents and LLMs' combining human expertise and technology, from agentic skills to coding and AI safety; no public pricing for data services."
+    },
+    {
+      "name": "Scale AI",
+      "domain": "scale.com",
+      "visits": 536040,
+      "mom": -13.11,
+      "search": 44,
+      "direct": 31.4,
+      "source": "https://vaneform.com/e/scale-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "'Reliable AI Systems for Critical Decisions' - proven data, evaluations and outcomes for AI labs, governments and the Fortune 500; no public pricing."
+    },
+    {
+      "name": "Surge AI",
+      "domain": "surgehq.ai",
+      "visits": 246260,
+      "mom": 0.46,
+      "search": 26.2,
+      "direct": 57.8,
+      "source": "https://vaneform.com/e/surgehq-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "'Human Intelligence for AGI' - RL-focused human data labeling and enrichment for frontier labs; no public pricing."
+    },
+    {
+      "name": "Invisible Technologies",
+      "domain": "invisible.co",
+      "visits": 6610,
+      "mom": -50.11,
+      "search": 32.3,
+      "direct": 50.7,
+      "source": "https://vaneform.com/e/invisible-co",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "'Applied AI Research for Enterprise' - AI operations, forward-deployed workflows and training-data services; no public pricing."
+    },
+    {
+      "name": "Prolific",
+      "domain": "prolific.com",
+      "visits": 19520000,
+      "mom": 4.37,
+      "search": 9.6,
+      "direct": 68.8,
+      "source": "https://vaneform.com/e/prolific-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "'Easily collect high-quality data from real people' - participant platform plus expert/AI-data services (healthcare experts across 35+ specialties); the only peer here with a public pricing page."
+    }
+  ]
+}

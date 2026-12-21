@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-21",
+  "source": "https://afterquery.com",
+  "sourceRead": "2026-12-21T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 300000,
+  "perkOpens": 85000,
+  "registeredUsers": 300000,
+  "livePerks": 5161,
+  "monthlyVisitors": 2010000,
+  "monthlyOpens": 0,
+  "catalogueCount": 10,
+  "top": [
+    [
+      "afterquery",
+      89740
+    ],
+    [
+      "afterquery experts",
+      14590
+    ],
+    [
+      "after query",
+      10330
+    ],
+    [
+      "afterquery ai",
+      3450
+    ],
+    [
+      "after query login",
+      840
+    ]
+  ],
+  "issues": [
+    {
+      "id": "experts-subdomain-429",
+      "severity": "medium",
+      "url": "https://experts.afterquery.com/apply/product-manager-expert",
+      "title": "Whole experts subdomain serves HTTP 429 Vercel Security Checkpoint to non-browser clients",
+      "titleKo": "experts 서브도메인 전체가 비브라우저 클라이언트에 HTTP 429 Vercel Security Checkpoint 반환",
+      "reproduce": "Fetch https://experts.afterquery.com/ or the posting URL with any plain HTTP client (no JS); both return 429 with a 'Vercel Security Checkpoint - We're verifying your browser' page.",
+      "reproduceKo": "JS 없는 일반 HTTP 클라이언트로 experts.afterquery.com 루트나 공고 URL을 요청하면 둘 다 'Vercel Security Checkpoint - 브라우저 검증 중' 페이지와 함께 429가 반환된다.",
+      "observed": "Verified 2026-12-21: GET on the root and on /apply/product-manager-expert both returned HTTP 429 with title 'Vercel Security Checkpoint'; the posting is readable only in a real browser.",
+      "observedKo": "2026-12-21 직접 확인: 루트와 /apply/product-manager-expert 모두 429, 페이지 제목 'Vercel Security Checkpoint'. 공고는 실제 브라우저에서만 읽을 수 있다.",
+      "impact": "Link previews, AI agents, aggregators and candidates using text browsers cannot read postings; the apply funnel becomes invisible outside a JS browser session.",
+      "impactKo": "링크 미리보기·AI 에이전트·공고 애그리게이터·텍스트 브라우저 사용자는 공고를 읽지 못해 지원 퍼널이 JS 브라우저 밖에서는 보이지 않는다.",
+      "recommendation": "Serve public posting pages statically to first requests and move the checkpoint to form submission only.",
+      "recommendationKo": "공개 공고 페이지는 첫 요청에 정적으로 서빙하고, 체크포인트는 폼 제출 시점에만 적용하라.",
+      "screenshot": null
+    },
+    {
+      "id": "posting-industry-mismatch",
+      "severity": "medium",
+      "url": "https://experts.afterquery.com/apply/product-manager-expert",
+      "title": "PM expert posting is tagged 'Industry: Marketing and Public Relations'",
+      "titleKo": "PM 전문가 공고가 'Industry: Marketing and Public Relations'로 분류됨",
+      "reproduce": "Open the posting in a browser and read the sidebar metadata block under the job description.",
+      "reproduceKo": "브라우저에서 공고를 열고 직무 설명 아래 사이드바 메타데이터 블록을 읽는다.",
+      "observed": "Sidebar shows: Hourly rate $85/hr, Job Type Contract, Industry 'Marketing and Public Relations', Location Remote - for a product-judgment evaluation-authoring role at an AI data lab.",
+      "observedKo": "사이드바는 시급 $85/시간, Contract, Industry 'Marketing and Public Relations', Remote를 보여준다. AI 데이터 랩의 프로덕트 저지먼트 평가 제작 직무임에도 불구하고.",
+      "impact": "Wrong industry tag breaks job-board filtering and signals metadata sloppiness to the exact senior PM audience the posting targets.",
+      "impactKo": "잘못된 산업 태그는 잡보드 필터링을 깨뜨리고, 공고가 노리는 시니어 PM에게 메타데이터 관리 부실이라는 신호를 준다.",
+      "recommendation": "Set the industry taxonomy to AI/Data or Software for expert postings and audit the default category mapping.",
+      "recommendationKo": "전문가 공고의 산업 분류를 AI/데이터 또는 소프트웨어로 바로잡고 기본 카테고리 매핑을 점검하라.",
+      "screenshot": null
+    },
+    {
+      "id": "contact-expert-deadend",
+      "severity": "medium",
+      "url": "https://afterquery.com/contact",
+      "title": "Contact page auto-discards expert-role inquiries but offers no expert routing",
+      "titleKo": "문의 페이지가 전문가 지원 메일을 자동 폐기하면서도 전문가용 경로를 제공하지 않음",
+      "reproduce": "Open /contact from the main site; the interest dropdown offers only enterprise/data options and a footnote says expert-role messages are discarded.",
+      "reproduceKo": "메인 사이트에서 /contact를 열면 관심사 드롭다운에 기업·데이터 옵션만 있고, 각주에서 전문가 지원 메일은 자동 폐기된다고 안내한다.",
+      "observed": "Page states: \"If you're looking for our Experts site (contract jobs), please refer to experts.afterquery.com. All messages seeking Expert roles are automatically discarded.\" Interest options: custom dataset, off-the-shelf datasets, enterprise AI consulting, end-to-end implementation.",
+      "observedKo": "페이지 문구: \"Experts 사이트(계약직)를 찾는다면 experts.afterquery.com을 이용하라. 전문가 역할을 찾는 모든 메시지는 자동 폐기된다.\" 관심사 옵션은 커스텀 데이터셋·오프더셸프·엔터프라이즈 컨설팅·구현 4개뿐.",
+      "impact": "Experts who land on the main site (e.g. via 'Get data' or search) hit a dead end; the largest traffic segment (contractor candidates, see brand searches 'afterquery experts') has no path from the main nav.",
+      "impactKo": "메인 사이트에 들어온 전문가('Get data'나 검색 경유)는 막다른 길에 도달한다. 최대 트래픽 세그먼트(계약직 지원자, 브랜드 검색 'afterquery experts' 참조)가 메인 내비에서 전문가 포털로 가는 길이 없다.",
+      "recommendation": "Add an explicit 'Work as an expert' nav item linking to experts.afterquery.com instead of silently discarding misrouted mail.",
+      "recommendationKo": "잘못 온 메일을 조용히 폐기하는 대신 메인 내비에 experts.afterquery.com으로 가는 '전문가로 일하기' 항목을 추가하라.",
+      "screenshot": null
+    },
+    {
+      "id": "no-public-pricing",
+      "severity": "medium",
+      "url": "https://afterquery.com/products",
+      "title": "No public pricing or starting price anywhere on the buyer-facing site",
+      "titleKo": "구매자용 사이트 어디에도 공개 가격·시작 가격이 없음",
+      "reproduce": "Scan /products, /solutions and /contact for any price, range or 'starting at' figure; all CTAs are 'Get data' / 'Collaborate with us' contact forms.",
+      "reproduceKo": "/products, /solutions, /contact에서 가격·범위·'starting at' 수치를 찾는다. 모든 CTA는 'Get data'/'Collaborate with us' 연락 폼뿐이다.",
+      "observed": "No price appears on any buyer-facing page; the only public rates are contractor-side ($60-$110/hr on the expert posting). Vaneform's profile guesses 'Entry price: Subscription', but the site itself publishes none.",
+      "observedKo": "구매자용 페이지 어디에도 가격이 없다. 공개 요금은 전문가(공급)측 $60~$110/시간이 유일. Vaneform은 'Entry price: Subscription'으로 추정하지만 사이트 자체는 가격을 공개하지 않는다.",
+      "impact": "Enterprise buyers cannot budget or qualify Before a sales call, and the 12-product catalog reads as bespoke services only, which can stall smaller deals.",
+      "impactKo": "엔터프라이즈 바이어는 세일즈콜 전에 예산 산정·적합성 판단이 불가하고, 12개 제품 카탈로그가 전부 맞춤 서비스로만 읽혀 소규모 딜이 정체될 수 있다.",
+      "recommendation": "Publish starting-price bands or engagement minimums for off-the-shelf data and evals; keep custom work sales-gated.",
+      "recommendationKo": "오프더셸프 데이터·평가에는 시작 가격대나 최소 계약 규모를 공개하고, 커스텀 작업만 세일즈 게이트를 유지하라.",
+      "screenshot": null
+    },
+    {
+      "id": "logo-walls-image-only",
+      "severity": "low",
+      "url": "https://afterquery.com/solutions",
+      "title": "'Backed by angels' and 'Trusted by' logo walls are images with empty alt text",
+      "titleKo": "'Backed by angels'·'Trusted by' 로고 월이 빈 alt의 이미지로만 존재",
+      "reproduce": "Extract the text of the homepage and /solutions (or view with images off): the sentences 'Backed by angels from' and 'Trusted by' are followed by logo strips whose img alt attributes are all empty.",
+      "reproduceKo": "홈페이지와 /solutions의 텍스트를 추출하면(또는 이미지 끄고 보면) 'Backed by angels from'과 'Trusted by' 문구 뒤 로고 스트립 img의 alt가 전부 비어 있다.",
+      "observed": "Text extraction of both pages shows the label text but zero investor or customer names; every img on the pages has alt=\"\".",
+      "observedKo": "두 페이지의 텍스트 추출 결과 라벨 문구만 있고 투자자·고객사 이름은 하나도 없다. 페이지의 모든 img가 alt=\"\".",
+      "impact": "The site's strongest proof points (named investors, named customers like NVIDIA/Legora/Hebbia) are invisible to search engines, screen readers and AI crawlers.",
+      "impactKo": "사이트의 핵심 신뢰 근거(NVIDIA·Legora·Hebbia 등 고객사, 투자사)가 검색엔진·스크린리더·AI 크롤러에 보이지 않는다.",
+      "recommendation": "Give each logo a real alt/aria-label, or render partner names as text captions.",
+      "recommendationKo": "각 로고에 실제 alt/aria-label을 넣거나 파트너 이름을 텍스트 캡션으로 렌더링하라.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "verified practitioners",
+      "labelKo": "검증된 전문가 인력",
+      "display": "300,000+",
+      "value": 300000,
+      "sourceUrl": "https://afterquery.com/products",
+      "quote": "Draws on 300,000+ verified practitioners across medicine, law, finance, engineering, and more"
+    },
+    {
+      "label": "data partnership referral bonus",
+      "labelKo": "데이터 파트너십 추천 보너스",
+      "display": "up to $85k",
+      "value": 85000,
+      "sourceUrl": "https://afterquery.com/data-partnerships",
+      "quote": "Know someone to refer? Earn up to $85k"
+    },
+    {
+      "label": "Legora BAR benchmark cases",
+      "labelKo": "Legora BAR 벤치마크 케이스 수",
+      "display": "5,161 cases",
+      "value": 5161,
+      "sourceUrl": "https://afterquery.com/blog/building-a-frontier-legal-evaluation-in-partnership-with-legora",
+      "quote": "5,161 cases across 28 practice areas and 11,075 source documents"
+    },
+    {
+      "label": "NVIDIA GDPval uplift from AfterQuery warmup",
+      "labelKo": "AfterQuery 워밍업의 NVIDIA GDPval 성능 향상",
+      "display": "11.4 GDPval points",
+      "value": 11.4,
+      "sourceUrl": "https://afterquery.com/blog/how-afterquery-helped-nvidia-hill-climb-gdpval",
+      "quote": "the only data vendor named in their technical report, worth 11.4 GDPval points in their warmup ablation (blog ablation table: GDPval 35.3 -> 46.7)"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "verified practitioners",
+    "registeredUsersKo": "검증된 전문가 인력",
+    "perkOpensEn": "data partnership referral bonus",
+    "perkOpensKo": "데이터 파트너십 추천 보너스",
+    "livePerksEn": "Legora BAR benchmark cases",
+    "livePerksKo": "Legora BAR 벤치마크 케이스 수",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

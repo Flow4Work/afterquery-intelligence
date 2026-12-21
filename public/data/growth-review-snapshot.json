@@ -1,0 +1,585 @@
+{
+  "checkedAt": "2026-12-21",
+  "ratings": [
+    {
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "reviewCount": 166,
+      "url": "https://www.trustpilot.com/review/afterquery.com",
+      "collectedAt": "2026-12-21",
+      "distribution": {
+        "1": 30.1,
+        "2": 13.9,
+        "3": 14.5,
+        "4": 16.9,
+        "5": 24.7
+      }
+    },
+    {
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "G2",
+      "rating": 4.3,
+      "reviewCount": 34,
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "collectedAt": "2026-12-21",
+      "distribution": {
+        "1": 0,
+        "2": 2.9,
+        "3": 0,
+        "4": 50,
+        "5": 47.1
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "tp-6b2168fa",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b2168fa3593e7b21b45dda9",
+      "rating": 1,
+      "titleI18n": [
+        "0 star: AfterQuery, or as I call it, AfterDeath ☠️",
+        "별 0개. 제 별명은 AfterDeath(죽음 이후)입니다"
+      ],
+      "summary": [
+        "A months-long expert reviewer says they have never dealt with a worse company and renames it AfterDeath.",
+        "수개월간 전문가 평가 업무를 했다며 지금까지 만난 최악의 회사라는 평가. 리뷰어는 회사를 AfterDeath로 부른다."
+      ]
+    },
+    {
+      "id": "tp-6b20cd8e",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b20cd8e2b833cd6bd7b147f",
+      "rating": 1,
+      "titleI18n": [
+        "Permanently Banned After Simply Asking a Question",
+        "질문 하나만 했을 뿐인데 영구 정지당했습니다"
+      ],
+      "summary": [
+        "After 10 approved Project Gold tasks, their account was permanently banned soon after they asked a question about the paused project.",
+        "Project Gold에서 승인된 태스크 10개를 끝냈는데, 중단된 프로젝트 관련 질문을 하고 얼마 지나지 않아 계정이 영구 정지되었다는 주장."
+      ]
+    },
+    {
+      "id": "tp-6b1be208",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b1be2080c4416c922e8f8f7",
+      "rating": 1,
+      "titleI18n": [
+        "Constructive criticism led to Ban",
+        "건설적인 비판이 계정 정지로 이어졌습니다"
+      ],
+      "summary": [
+        "A Project Summit contributor says they were banned after objecting to pay dilution that assumed a 2-hour task actually took over 6 hours.",
+        "Project Summit 참여자가 실제로는 6시간 이상 걸리는 태스크를 2시간으로 간주해 단가를 낮춘 정책에 항의하다가 계정 정지를 당했다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6b12ecc3",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b12ecc350b40911dcaf5a45",
+      "rating": 1,
+      "titleI18n": [
+        "Identity verification issues ",
+        "신원 인증 문제"
+      ],
+      "summary": [
+        "A US citizen with a passport and driver license says AfterQuery repeatedly failed to verify their identity.",
+        "여권과 운전면허를 갖춘 미국 시민조차 AfterQuery의 신원 인증을 통과하지 못해 답답하다는 후기."
+      ]
+    },
+    {
+      "id": "tp-6b05e071",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b05e071d43de17be12d3867",
+      "rating": 1,
+      "titleI18n": [
+        "Six hours of unpaid assessments for a potential $20/hour opportunity",
+        "시급 20달러짜리 자리를 위해 6시간 무급 평가를 했습니다"
+      ],
+      "summary": [
+        "They spent roughly six hours on unpaid assessments for a remote game-testing role and never received the work.",
+        "원격 게임 테스트 자리에 지원해 약 6시간의 무급 평가를 치렀지만 정작 실제 일은 시작하지 못했다는 후기."
+      ]
+    },
+    {
+      "id": "tp-6b01daec",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b01daecc115bd5b3bc795d9",
+      "rating": 1,
+      "titleI18n": [
+        "Serious Concerns About Fairness, Transparency, Compensation, and Contributor Support",
+        "공정성, 투명성, 보상에 대한 심각한 우려"
+      ],
+      "summary": [
+        "A contributor raises serious concerns about evaluation fairness, communication, and compensation practices.",
+        "평가 공정성, 소통, 보상 관행 전반에 대해 심각한 의문을 제기한 기여자의 후기."
+      ]
+    },
+    {
+      "id": "tp-6afcb412",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6afcb4122db7ccf2ef850981",
+      "rating": 1,
+      "titleI18n": [
+        "This platform is a scam",
+        "이 플랫폼은 사기입니다"
+      ],
+      "summary": [
+        "Tasks advertised as 15-20 minutes of work allegedly take hours each, making the promised earnings unrealistic.",
+        "15~20분이면 끝난다고 안내된 태스크가 실제로는 몇 시간씩 걸려 약속된 수입이 비현실적이라는 주장."
+      ]
+    },
+    {
+      "id": "tp-6af59e6a",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6af59e6a32784913b4b21ede",
+      "rating": 1,
+      "titleI18n": [
+        "Faulty ID Verification System With No Option to Retry",
+        "재시도도 안 되는 고장 난 신원 인증 시스템"
+      ],
+      "summary": [
+        "After signing NDAs and submitting a license photo, the automated ID check failed with no option to retry, ending their application.",
+        "NDA 서명과 면허 사진 제출까지 마쳤는데 자동 신원 인증이 실패했고 재시도 버튼조차 없어 지원이 끝났다는 후기."
+      ]
+    },
+    {
+      "id": "tp-6b10ed9e",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b10ed9e22eecd9060facbbc",
+      "rating": 2,
+      "titleI18n": [
+        "Account terminated with no specific reason given",
+        "구체적인 사유 없이 계정이 해지되었습니다"
+      ],
+      "summary": [
+        "A Summit reviewer says they were permanently terminated for an unspecified confirmed violation, with pending payments possibly withheld.",
+        "확인된 위반이라는 문구만으로 위반 내용을 밝히지 않은 채 계정이 영구 해지되었고, 미지급금도 보류될 수 있다는 통지를 받았다는 후기."
+      ]
+    },
+    {
+      "id": "tp-6b03a549",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b03a54919a5d5ef21a7b044",
+      "rating": 2,
+      "titleI18n": [
+        "It was extremely hard to register and...",
+        "가입과 신원 인증이 극도로 어려웠습니다"
+      ],
+      "summary": [
+        "Registration and identity verification were so difficult that they had to contact support and wait 24 hours.",
+        "가입과 신원 인증 단계가 너무 어려워 지원팀에 문의하고 24시간을 기다려야 했다는 불만."
+      ]
+    },
+    {
+      "id": "tp-6afc4df6",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6afc4df6f76982a784fb9166",
+      "rating": 3,
+      "titleI18n": [
+        "The earnings are good but takes too...",
+        "수익은 좋지만 받는 데 너무 오래 걸립니다"
+      ],
+      "summary": [
+        "Earnings are described as good, but payouts take too long and the reviewer doubts the platform is worth it.",
+        "수익 자체는 괜찮다는 평가지만 지급이 너무 느려 값어치가 있는지 의문스럽다는 중간 평."
+      ]
+    },
+    {
+      "id": "tp-6af6a346",
+      "topic": "eligibility",
+      "url": "https://www.trustpilot.com/reviews/6af6a3460d83bde7ea0f7f7d",
+      "rating": 2,
+      "titleI18n": [
+        "You have to mainly have a degree to get...",
+        "공고 대부분을 보려면 학위가 있어야 합니다"
+      ],
+      "summary": [
+        "Most listed jobs effectively require a degree, which limits access for non-degree applicants.",
+        "올라오는 일자리 대부분이 사실상 학위를 요구해 학위가 없으면 지원 자체가 어렵다는 지적."
+      ]
+    },
+    {
+      "id": "tp-6b0fc18a",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6b0fc18ad00000aec470f6f4",
+      "rating": 3,
+      "titleI18n": [
+        "The list of remote opportunities is...",
+        "원격 기회 목록이 너무 길어서 부담스럽습니다"
+      ],
+      "summary": [
+        "The long, unfiltered list of remote openings feels overwhelming, and the reviewer asks for narrowing filters.",
+        "원격 일자리 목록이 필터 없이 너무 길게 나열되어 탐색이 힘들다는 평. 필터 기능을 요청."
+      ]
+    },
+    {
+      "id": "tp-6afe1bc1",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6afe1bc182700ab4903f7da2",
+      "rating": 3,
+      "titleI18n": [
+        "They have a large quantity of jobs...",
+        "공고 수는 많지만 저와는 안 맞았습니다"
+      ],
+      "summary": [
+        "Many jobs are listed, but the site was not a fit for this reviewer though it may help others.",
+        "일자리 수는 많지만 정작 본인에게는 맞는 일이 없었다는 중립적 평가. 다른 사람에게는 도움이 될 수 있다고 봄."
+      ]
+    },
+    {
+      "id": "tp-6af8d20f",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6af8d20f0ed5a62e32bbdd2c",
+      "rating": 3,
+      "titleI18n": [
+        "First impressions ",
+        "첫인상 - 무례한 상담원을 만났습니다"
+      ],
+      "summary": [
+        "Their first support contact about a profile question met what they call the rudest employee they have seen in a while.",
+        "프로필 작성 중 문의했는데, 만난 지원 직원이 오랜만에 본 최악으로 무례한 사람이었다는 첫인상 후기."
+      ]
+    },
+    {
+      "id": "tp-6b0743da",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b0743da49911f115f44e8b6",
+      "rating": 4,
+      "titleI18n": [
+        "AfterQuery Expert is a unique AI-training platform for Experts!",
+        "전문가를 위한 독특한 AI 학습 플랫폼"
+      ],
+      "summary": [
+        "An easy, straightforward sign-up impressed them, though they still have to take the assessment.",
+        "가입 절차가 쉽고 직관적이라 인상적이었다는 초기 후기. 아직 평가는 치러야 함."
+      ]
+    },
+    {
+      "id": "tp-6b0742b0",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b0742b0430bb83bb67c8fcc",
+      "rating": 4,
+      "titleI18n": [
+        "Variety of Opportunities to Try",
+        "시도해 볼 수 있는 기회가 다양합니다"
+      ],
+      "summary": [
+        "Compared with other AI work sites, they find the opportunities clearly laid out and easy to find.",
+        "다른 AI 업무 사이트에 비해 기회가 명확하게 정리되어 찾기 쉽다는 평가."
+      ]
+    },
+    {
+      "id": "tp-6af87604",
+      "topic": "eligibility",
+      "url": "https://www.trustpilot.com/reviews/6af876046b37607c153fcfa7",
+      "rating": 4,
+      "titleI18n": [
+        "The platform is user-friendly",
+        "사용자 친화적이지만 학위 요구가 많습니다"
+      ],
+      "summary": [
+        "The platform is user-friendly, but a significant number of positions require advanced degrees like a bachelor.",
+        "플랫폼은 쓰기 편리하지만 상당수 포지션이 학사 이상의 학위를 요구한다는 지적."
+      ]
+    },
+    {
+      "id": "tp-6af4d5ba",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6af4d5bac73d0b7cbcefc415",
+      "rating": 4,
+      "titleI18n": [
+        "What made this experience great was the...",
+        "가이드가 훌륭했던 경험"
+      ],
+      "summary": [
+        "A step-by-step guide covered sign-up, onboarding, payment setup, and assessments for each opportunity.",
+        "가입부터 온보딩, 결제 설정, 각 기회의 평가까지 단계별로 안내해 주는 가이드가 좋았다는 후기."
+      ]
+    },
+    {
+      "id": "tp-6afa2cbe",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6afa2cbe56e7b2a454f079a5",
+      "rating": 4,
+      "titleI18n": [
+        "User friendly although payment...",
+        "편리하지만 결제 정보는 혼란스럽습니다"
+      ],
+      "summary": [
+        "The platform is user-friendly, although payment information was confusing.",
+        "사용은 편리하지만 결제 관련 정보가 혼란스러웠다는 평."
+      ]
+    },
+    {
+      "id": "tp-6af65f2e",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6af65f2e52cf517f965d4704",
+      "rating": 4,
+      "titleI18n": [
+        "The response I got from the support...",
+        "지원팀의 응답에 만족합니다"
+      ],
+      "summary": [
+        "The responses they received from the support team were satisfying.",
+        "지원팀의 응답에 만족했다는 짧은 긍정 후기."
+      ]
+    },
+    {
+      "id": "tp-6b24edd1",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b24edd13ef542aa92e04564",
+      "rating": 5,
+      "titleI18n": [
+        "Onboarding was easy and finding my...",
+        "온보딩이 쉽고 제 프로필을 찾기도 간단했습니다"
+      ],
+      "summary": [
+        "Onboarding was easy and finding their profile was simple.",
+        "온보딩이 쉬웠고 내 프로필 찾기도 간단했다는 짧은 후기."
+      ]
+    },
+    {
+      "id": "tp-6b07e0c0",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6b07e0c0cc6c791b09113b92",
+      "rating": 5,
+      "titleI18n": [
+        "Easy navigation",
+        "탐색이 쉽습니다"
+      ],
+      "summary": [
+        "Easy navigation with many tasks and jobs to choose from across skill levels.",
+        "다양한 난이도의 태스크와 일자리가 많고 탐색이 쉽다는 후기."
+      ]
+    },
+    {
+      "id": "tp-6b00bd89",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b00bd8901adc36da2fcb592",
+      "rating": 5,
+      "titleI18n": [
+        "Very great opportunity to earn some...",
+        "부수입을 벌기에 아주 좋은 기회"
+      ],
+      "summary": [
+        "A simple sign-up and quick payouts make it a good side-income opportunity.",
+        "가입이 간단하고 지급도 빨라 부수입 용도로 좋다는 평."
+      ]
+    },
+    {
+      "id": "tp-6af27793",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6af27793b9ac000bf7206dff",
+      "rating": 5,
+      "titleI18n": [
+        "Fair pay and transparent, supportive project leads",
+        "공정한 보수, 투명하고 지지적인 프로젝트 리드"
+      ],
+      "summary": [
+        "On Project Seer the pay was fair and arrived as promised, with supportive project leads.",
+        "Project Seer 프로젝트에서 보수가 약속대로 지급되었고 프로젝트 리드의 지원이 좋았다는 후기."
+      ]
+    },
+    {
+      "id": "tp-6af8eb1f",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6af8eb1f3c0bc828d8ca72d3",
+      "rating": 5,
+      "titleI18n": [
+        "Great Experience Working with AfterQuery",
+        "AfterQuery와 함께 일한 좋은 경험"
+      ],
+      "summary": [
+        "Several projects gave them opportunities to work on interesting contributions, with a positive overall experience.",
+        "여러 프로젝트에 참여하며 흥미로운 작업을 할 기회를 얻어 전반적으로 긍정적이라는 후기."
+      ]
+    },
+    {
+      "id": "tp-6af70bd1",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6af70bd1caf3f625ca9b9076",
+      "rating": 5,
+      "titleI18n": [
+        "Very good experience and the payment...",
+        "아주 좋은 경험, 지급도 항상 정확했습니다"
+      ],
+      "summary": [
+        "A very good experience with payments always correct.",
+        "경험이 아주 좋았고 지급도 항상 정확했다는 평."
+      ]
+    },
+    {
+      "id": "tp-6af6094c",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6af6094cb715af87c7dc7f54",
+      "rating": 5,
+      "titleI18n": [
+        "Great platform with good pay",
+        "보수가 좋은 훌륭한 플랫폼"
+      ],
+      "summary": [
+        "Good pay, interesting projects, and a platform that is pretty easy to use.",
+        "보수가 좋고 프로젝트가 흥미로우며 사용이 비교적 간편하다는 후기."
+      ]
+    },
+    {
+      "id": "tp-6af4c2d0",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6af4c2d079217aceec676267",
+      "rating": 5,
+      "titleI18n": [
+        "My experience with Summit and Crown",
+        "Summit과 Crown 프로젝트 참여 소감"
+      ],
+      "summary": [
+        "They appreciate contributing to AI evaluation on Project Summit and Project Crown and the team invitation.",
+        "Project Summit과 Crown에서 AI 평가에 기여할 기회와 팀의 초대에 감사한다는 후기."
+      ]
+    },
+    {
+      "id": "g2-rahulg-20261020",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "rating": 4,
+      "titleI18n": [
+        "Expert-Guided AI Evaluations That Pinpoint Where Models Fail",
+        "모델이 어디서 실패하는지 짚어주는 전문가 주도 AI 평가"
+      ],
+      "summary": [
+        "A senior product manager at an enterprise praises expert-guided evaluations that pinpoint where models fail.",
+        "대기업 소속 시니어 프로덕트 매니저가 모델 실패 지점을 정확히 짚어주는 전문가 주도 평가를 높이 평가."
+      ]
+    },
+    {
+      "id": "g2-ankitm-20261020",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "rating": 4,
+      "titleI18n": [
+        "Helpful platform for evaluating and improving model training data",
+        "모델 학습 데이터 평가와 개선에 유용한 플랫폼"
+      ],
+      "summary": [
+        "A junior Node.js developer finds the platform helpful for evaluating and improving model training data.",
+        "주니어 Node.js 개발자가 모델 학습 데이터를 평가하고 개선하는 데 유용하다고 평가."
+      ]
+    },
+    {
+      "id": "g2-betaniag-20261019",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Fast Queries and Smooth Performance on Large Datasets",
+        "대용량 데이터셋에서도 빠른 쿼리와 매끄러운 성능"
+      ],
+      "summary": [
+        "Fast queries and smooth performance even on large datasets.",
+        "대용량 데이터셋에서도 쿼리가 빠르고 성능이 매끄럽다는 평."
+      ]
+    },
+    {
+      "id": "g2-housseini-20261023",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "rating": 4,
+      "titleI18n": [
+        "AfterQuery: Flexible Remote Assignments to Enhance Your Skills",
+        "실력을 키울 수 있는 유연한 원격 과제"
+      ],
+      "summary": [
+        "Flexible remote assignments that help sharpen skills (AI translated from French).",
+        "실력 향상에 도움이 되는 유연한 원격 과제라는 평(프랑스어 원문, AI 번역 표시)."
+      ]
+    },
+    {
+      "id": "g2-darwynm-20261016",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Cuts Data Lookup Time with Fast, Plain-Language Queries",
+        "평문 쿼리로 자료 조회 시간을 대폭 단축"
+      ],
+      "summary": [
+        "Plain-language queries cut data lookup time significantly (AI translated).",
+        "평문 쿼리 덕분에 자료 조회 시간이 크게 줄었다는 평(AI 번역 표시)."
+      ]
+    },
+    {
+      "id": "g2-osmanb-20261020",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "AfterQuery simplifies data analysis with powerful AI capabilities.",
+        "강력한 AI 기능으로 데이터 분석을 단순화"
+      ],
+      "summary": [
+        "The platform simplifies data analysis with powerful AI capabilities.",
+        "강력한 AI 기능 덕분에 데이터 분석이 한결 쉬워졌다는 평."
+      ]
+    },
+    {
+      "id": "g2-tusharp-20261104",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "High Pay, Engaging Work, and a Flexible Remote Schedule",
+        "높은 보수, 흥미로운 일, 유연한 원격 일정"
+      ],
+      "summary": [
+        "High pay, engaging work, and a flexible remote schedule.",
+        "보수가 높고 일이 흥미로우며 원격 근무 일정이 유연하다는 평."
+      ]
+    },
+    {
+      "id": "g2-pranjals-20261025",
+      "topic": "trust",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "AfterQuery Validates Its Own Data—Benchmark-Driven, Research-Lab Quality",
+        "벤치마크 기반으로 검증되는 연구실 수준의 데이터"
+      ],
+      "summary": [
+        "The reviewer sees the data as benchmark-driven and validated at research-lab quality.",
+        "자사 데이터가 벤치마크로 검증되어 연구실 수준이라고 평가."
+      ]
+    },
+    {
+      "id": "g2-muskanr-20261023",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "rating": 4,
+      "titleI18n": [
+        "AfterQuery Speeds Up Analytics with Clear Query Plan Visuals and Smart Optimization",
+        "쿼리 플랜 시각화와 스마트 최적화로 분석 가속"
+      ],
+      "summary": [
+        "Clear query-plan visuals and smart optimization speed up analytics work.",
+        "명확한 쿼리 플랜 시각화와 스마트 최적화가 분석 속도를 높인다는 평."
+      ]
+    },
+    {
+      "id": "g2-savinh-20261022",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "AfterQuery Quickly Turns Complex Data Into Clear, Plain-Language Insights",
+        "복잡한 데이터를 이해하기 쉬운 인사이트로 빠르게 전환"
+      ],
+      "summary": [
+        "Complex data turns quickly into clear, plain-language insights.",
+        "복잡한 데이터가 빠르게 누구나 이해할 수 있는 인사이트로 바뀐다는 평."
+      ]
+    }
+  ]
+}

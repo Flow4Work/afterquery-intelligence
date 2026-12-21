@@ -1,0 +1,116 @@
+{
+  "collectedAt": "2026-12-21",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/afterquery-com",
+  "crosscheck": "https://www.similarweb.com/website/afterquery.com/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 1659785,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 2010000,
+      "mom": 21.1
+    }
+  ],
+  "channels": [
+    [
+      "Direct",
+      "직접 방문",
+      56.8
+    ],
+    [
+      "Referrals",
+      "레퍼럴",
+      12.4
+    ],
+    [
+      "Search",
+      "검색",
+      10.7
+    ],
+    [
+      "Social",
+      "소셜",
+      10.4
+    ],
+    [
+      "Email",
+      "이메일",
+      7
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      1.1
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      1.1
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      0.4
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      38.4
+    ],
+    [
+      "India",
+      "인도",
+      8.7
+    ],
+    [
+      "United Kingdom",
+      "영국",
+      7.7
+    ],
+    [
+      "Pakistan",
+      "파키스탄",
+      6.5
+    ],
+    [
+      "Mexico",
+      "멕시코",
+      5.3
+    ],
+    [
+      "Others",
+      "기타",
+      33.4
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 473,
+    "pagesPerVisit": 7.18,
+    "bounceRate": 35.19
+  },
+  "funnelSource": "https://experts.afterquery.com/apply/product-manager-expert",
+  "terms": "https://afterquery.com",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/afterquery.com/overview/"
+  },
+  "targets": {
+    "visits": 2600000,
+    "bounceRate": 32,
+    "referralAI": 5
+  },
+  "baselineVisits": 2010000
+}

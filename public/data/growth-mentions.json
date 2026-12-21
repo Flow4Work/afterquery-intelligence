@@ -1,0 +1,486 @@
+{
+  "checkedAt": "2026-12-21",
+  "contentPages": [
+    [
+      "Homepage - Expert Data for Frontier AI",
+      "홈페이지 - 프런티어 AI를 위한 전문가 데이터",
+      "https://afterquery.com"
+    ],
+    [
+      "Our Products - AI Training Data (12 capability lines + data catalog request)",
+      "제품 - AI 학습 데이터 (12개 역할군 + 데이터 카탈로그 신청)",
+      "https://afterquery.com/products"
+    ],
+    [
+      "For Enterprises - Evaluate, Curate, Post-train, Deploy",
+      "엔터프라이즈 - Evaluate, Curate, Post-train, Deploy 4단계",
+      "https://afterquery.com/solutions"
+    ],
+    [
+      "Data Partnerships - License Your Company's Data",
+      "데이터 파트너십 - 회사 데이터 라이선스",
+      "https://afterquery.com/data-partnerships"
+    ],
+    [
+      "Research & Blog - benchmarks and case studies",
+      "리서치·블로그 - 벤치마크·케이스 스터디",
+      "https://afterquery.com/research"
+    ],
+    [
+      "Knowledge Base - AI training-data explainers",
+      "지식 베이스 - AI 학습데이터 설명 콘텐츠",
+      "https://afterquery.com/knowledge"
+    ],
+    [
+      "Careers - 41 open roles (San Francisco)",
+      "채용 - 41개 공개 직무 (샌프란시스코)",
+      "https://afterquery.com/careers"
+    ],
+    [
+      "Experts portal - contractor job board and applications",
+      "전문가 포털 - 계약직 잡 보드·지원",
+      "https://experts.afterquery.com"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Outlier",
+      "price": "—",
+      "free": [
+        "Scale's expert network: 'expert network for PhDs, researchers and domain professionals' doing AI training work; no public pricing.",
+        "Scale의 전문가 네트워크. 'PhD·연구자·도메인 전문가 대상 AI 학습 업무 네트워크'; 공개 가격 없음."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://outlier.ai",
+      "note": [
+        "Scale's expert network: 'expert network for PhDs, researchers and domain professionals' doing AI training work; no public pricing.",
+        "Scale의 전문가 네트워크. 'PhD·연구자·도메인 전문가 대상 AI 학습 업무 네트워크'; 공개 가격 없음."
+      ]
+    },
+    {
+      "name": "Mercor",
+      "price": "—",
+      "free": [
+        "AI-powered expert/talent marketplace 'organizing human intelligence to power the AI economy'; site 403s plain fetch, positioning taken from Vaneform's crawl snippet; no public pricing.",
+        "AI 매칭 전문가·인재 마켓플레이스('AI 경제를 움직이는 인간 지성 조직화'). 사이트가 일반 fetch에 403을 반환해 포지셔닝은 Vaneform 크롤 스니펫 기준; 공개 가격 없음."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vaneform.com/e/mercor-com",
+      "note": [
+        "AI-powered expert/talent marketplace 'organizing human intelligence to power the AI economy'; site 403s plain fetch, positioning taken from Vaneform's crawl snippet; no public pricing.",
+        "AI 매칭 전문가·인재 마켓플레이스('AI 경제를 움직이는 인간 지성 조직화'). 사이트가 일반 fetch에 403을 반환해 포지셔닝은 Vaneform 크롤 스니펫 기준; 공개 가격 없음."
+      ]
+    },
+    {
+      "name": "micro1",
+      "price": "—",
+      "free": [
+        "'Data lab to train frontier models & evaluate agents'; AI-recruiter style expert sourcing; no public pricing.",
+        "'프런티어 모델 학습·에이전트 평가용 데이터 랩'. AI 리크루터 방식 전문가 소싱; 공개 가격 없음."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.micro1.ai",
+      "note": [
+        "'Data lab to train frontier models & evaluate agents'; AI-recruiter style expert sourcing; no public pricing.",
+        "'프런티어 모델 학습·에이전트 평가용 데이터 랩'. AI 리크루터 방식 전문가 소싱; 공개 가격 없음."
+      ]
+    },
+    {
+      "name": "Turing",
+      "price": "—",
+      "free": [
+        "AI-talent cloud turned LLM/post-training data provider; talent-side homepage titled 'Turing Talents | Top Compensation & Flexible Remote Work'; no public pricing.",
+        "AI 인재 클라우드에서 LLM·포스트트레이닝 데이터 공급으로 확장. 인재측 홈페이지 제목 'Turing Talents | Top Compensation & Flexible Remote Work'; 공개 가격 없음."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.turing.com",
+      "note": [
+        "AI-talent cloud turned LLM/post-training data provider; talent-side homepage titled 'Turing Talents | Top Compensation & Flexible Remote Work'; no public pricing.",
+        "AI 인재 클라우드에서 LLM·포스트트레이닝 데이터 공급으로 확장. 인재측 홈페이지 제목 'Turing Talents | Top Compensation & Flexible Remote Work'; 공개 가격 없음."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "We post-trained NVIDIA Nemotron 3.5 Super VL to be less sycophantic (LinkedIn)",
+        "We post-trained NVIDIA Nemotron 3.5 Super VL to be less sycophantic (LinkedIn)"
+      ],
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533570209798864896",
+      "note": [
+        "AfterQuery says it post-trained NVIDIA Nemotron 3.5 Super VL to be less sycophantic, raising fair-judgment accuracy on 319 human-checked Reddit disputes to 87% (+6.9 points, 13th to 5th of tested models).",
+        "AfterQuery가 NVIDIA Nemotron 3.5 Super VL을 아첨성이 덜 하도록 후학습시켜, 사람이 검증한 Reddit 분쟁 319건에서 공정 판단 정확도를 87%까지(+6.9포인트, 테스트 모델 중 13위에서 5위로) 올렸다고 발표."
+      ]
+    },
+    {
+      "title": [
+        "AfterQuery work with Hebbia featured in NVIDIA GTC DC keynote (LinkedIn)",
+        "AfterQuery work with Hebbia featured in NVIDIA GTC DC keynote (LinkedIn)"
+      ],
+      "url": "https://www.linkedin.com/posts/afterquery_afterquerys-work-with-hebbia-was-featured-activity-7534671062056361985-vX_S",
+      "note": [
+        "Post-trained Nemotron for Hebbia credit workflows with former credit investors; perfect solves rose from 47% to 74% at about 1/7 the cost, featured in Kari Ann Briski GTC DC keynote.",
+        "전직 크레딧 투자자들이 만든 태스크로 Hebbia 크레딧 워크플로용 Nemotron을 후학습. 정답률 47%에서 74%로, 비용은 약 1/7로 줄었다고 NVIDIA GTC DC 키노트에서 소개됨."
+      ]
+    },
+    {
+      "title": [
+        "AfterQuery at NeurIPS 2026 Sydney, Booth 77 (LinkedIn)",
+        "AfterQuery at NeurIPS 2026 Sydney, Booth 77 (LinkedIn)"
+      ],
+      "url": "https://www.linkedin.com/posts/afterquery_afterquery-is-heading-to-sydney-for-neurips-activity-7533251071687737344-NLGL",
+      "note": [
+        "Company exhibiting at NeurIPS 2026 in Sydney (booth 77, cocktail hour Dec 7) and linking an accepted paper.",
+        "NeurIPS 2026 시드니에서 부스 77로 참가(12월 7일 칵테일 아워)하고 채택 논문을 공지."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/afterquery",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://x.com/afterquery",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Y Combinator company page",
+      "url": "https://www.ycombinator.com/companies/afterquery",
+      "kind": [
+        "Directory profile",
+        "디렉터리 프로필"
+      ]
+    },
+    {
+      "name": "AfterQuery Experts portal",
+      "url": "https://experts.afterquery.com",
+      "kind": [
+        "Official contractor portal",
+        "공식 계약직 전문가 포털"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Lead with the trust stack on the apply page",
+        "지원 페이지 상단에 신뢰 요소 배치"
+      ],
+      "body": [
+        "The posting differentiators (fully async, no screen recording or keystroke monitoring, weekly Stripe pay) sit below the fold, while applicants decide on the first screen.",
+        "완전 비동기·화면 녹화 없음·주간 Stripe 급여 같은 차별점이 첫 화면 아래에 있어, 지원자는 첫 화면만 보고 판단한다."
+      ],
+      "hypothesis": [
+        "Showing the async / no-monitoring / weekly-pay signals in the hero raises apply-start rate without hurting rubric pass rate.",
+        "상단 히어로에 비동기·무모니터링·주간급여 신호를 노출하면 루브릭 통과율을 깎지 않고 지원 시작률을 올린다."
+      ],
+      "test": [
+        "A/B hero variant with the three trust signals vs current hero; 2 weeks or ~1,000 sessions per arm; primary metric apply-start rate.",
+        "신뢰 신호 3개를 넣은 히어로 vs 현행 히어로 A/B; 2주 또는 arm당 ~1,000 세션; 1차 지표는 지원 시작률."
+      ],
+      "kpi": [
+        "Apply-start rate",
+        "지원 시작률"
+      ],
+      "guardrail": [
+        "Rubric pass rate of submitted applications must not drop.",
+        "제출 지원서의 루브릭 통과율 하락 금지."
+      ],
+      "evidence": {
+        "audit": [],
+        "reviewTopics": [
+          "pay transparency",
+          "async work",
+          "monitoring"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Show the $60-110/hr range up front",
+        "시간당 $60-110 레인지 조기 노출"
+      ],
+      "body": [
+        "The page headlines $85/hr while the real range of $60-110/hr, set from experience and not negotiated down, appears only in the body copy; mismatched expectations can inflate unqualified applies.",
+        "페이지는 $85/hr만 크게 보여주고 실제 레인지인 $60-110/hr(경력 기준, 시작 후 깎지 않음)는 본문에만 있어 기대 불일치 지원이 늘 수 있다."
+      ],
+      "hypothesis": [
+        "Exposing the range next to the $85/hr headline raises qualified apply rate and cuts mismatched applications.",
+        "$85/hr 헤드라인 옆에 레인지를 함께 노출하면 적격 지원률이 올라가고 기대 불일치 지원이 줄어든다."
+      ],
+      "test": [
+        "A/B the hourly-rate module: range plus headline vs headline only; 2 weeks; primary metric qualified-apply rate (rubric pass).",
+        "시급 모듈 A/B: 레인지+헤드라인 vs 헤드라인 단독; 2주; 1차 지표는 적격 지원률(루브릭 통과)."
+      ],
+      "kpi": [
+        "Qualified apply rate",
+        "적격 지원률"
+      ],
+      "guardrail": [
+        "Total apply volume must not fall more than 10%.",
+        "전체 지원량 10% 이상 하락 금지."
+      ],
+      "evidence": {
+        "audit": [
+          "pricing"
+        ],
+        "reviewTopics": [
+          "compensation",
+          "pay transparency"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Sample scenario preview on the apply page",
+        "지원 페이지에 샘플 시나리오 미리보기"
+      ],
+      "body": [
+        "Applicants cannot see what product judgment scenarios look like before applying, so self-selection is weak for a role judged on judgment quality.",
+        "지원 전에 프로덕트 저지먼트 시나리오가 어떤 건지 볼 수 없어, 판단 품질로 평가되는 역할인데 셀프 셀렉션이 약하다."
+      ],
+      "hypothesis": [
+        "A redacted sample scenario module raises rubric pass rate by attracting PMs who recognize the work.",
+        "일부 가린 샘플 시나리오 모듈이 일을 아는 PM을 끌어와 루브릭 통과율을 올린다."
+      ],
+      "test": [
+        "A/B with vs without a sample scenario module; 3 weeks; primary metric rubric pass rate of submissions.",
+        "샘플 시나리오 모듈 유무 A/B; 3주; 1차 지표는 제출물 루브릭 통과율."
+      ],
+      "kpi": [
+        "Rubric pass rate",
+        "루브릭 통과율"
+      ],
+      "guardrail": [
+        "Apply-start rate must not drop more than 10%.",
+        "지원 시작률 10% 이상 하락 금지."
+      ],
+      "evidence": {
+        "audit": [],
+        "reviewTopics": [
+          "job clarity",
+          "self-selection"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Cut the 5-minute apply to one screen",
+        "5분 지원 폼 한 화면 압축"
+      ],
+      "body": [
+        "The posting promises a five-minute apply (resume plus a few structured questions), but drop-off before submit is unmeasured on the page.",
+        "공고는 5분 지원(이력서+구조화 질문 몇 개)을 약속하지만, 제출 전 이탈은 페이지에서 측정되지 않는다."
+      ],
+      "hypothesis": [
+        "Collapsing the structured questions into a single progressive screen raises completion rate without lowering rubric pass rate.",
+        "구조화 질문을 한 화면 점진 폼으로 압축하면 루브릭 통과율을 유지하며 완료율이 올라간다."
+      ],
+      "test": [
+        "A/B single-screen vs multi-step form; 2 weeks; primary metric apply completion rate.",
+        "한 화면 vs 다단계 폼 A/B; 2주; 1차 지표는 지원 완료율."
+      ],
+      "kpi": [
+        "Apply completion rate",
+        "지원 완료율"
+      ],
+      "guardrail": [
+        "Structured-question answer completeness must not drop.",
+        "구조화 질문 응답 완성도 하락 금지."
+      ],
+      "evidence": {
+        "audit": [
+          "apply-friction"
+        ],
+        "reviewTopics": [
+          "application friction"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Expert referral loop",
+        "전문가 추천 루프"
+      ],
+      "body": [
+        "Contributors are practicing professionals who know other PMs, but there is no visible referral path turning that network into applicants.",
+        "기여자는 다른 PM을 아는 현직 전문가지만, 그 네트워크를 지원으로 바꾸는 추천 경로가 보이지 않는다."
+      ],
+      "hypothesis": [
+        "A shareable referral link from the experts console lifts referred applications at higher rubric pass rate.",
+        "전문가 콘솔의 공유용 추천 링크가 추천 지원을 늘리고 루브릭 통과률도 높인다."
+      ],
+      "test": [
+        "Ship a referral link to active experts and track referred vs organic applies for 4 weeks.",
+        "활동 중 전문가에게 추천 링크를 제공하고 4주간 추천 vs 자발적 지원을 추적."
+      ],
+      "kpi": [
+        "Referred applications per week",
+        "주간 추천 지원 수"
+      ],
+      "guardrail": [
+        "Referred applicants must clear the same published rubric.",
+        "추천 지원자도 동일한 공개 루브릭 통과 필수."
+      ],
+      "evidence": {
+        "audit": [],
+        "reviewTopics": [
+          "referrals",
+          "community"
+        ],
+        "pages": [],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "afterquery|expert data lab"
+    },
+    {
+      "id": "judgment",
+      "name": [
+        "Judgment work",
+        "판단 업무"
+      ],
+      "color": "#7c5cbf",
+      "match": "product judgment|judgment quality|scenario|reference answer|grade|grading|flag"
+    },
+    {
+      "id": "artifacts",
+      "name": [
+        "Specs & roadmaps",
+        "스펙·로드맵"
+      ],
+      "color": "#b8863b",
+      "match": "spec|roadmap|prd|strategy|prioriti|tradeoff"
+    },
+    {
+      "id": "terms",
+      "name": [
+        "Async & pay",
+        "비동기·급여"
+      ],
+      "color": "#3e7f8c",
+      "match": "async|stripe|\\$60|\\$110|10 hours|weekly pay|contractor"
+    },
+    {
+      "id": "aieval",
+      "name": [
+        "AI eval context",
+        "AI 평가 맥락"
+      ],
+      "color": "#8c4a5e",
+      "match": "frontier ai|ai lab|evaluation|training data|model|rubric|reasoning"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#9aa3ad",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "judgment",
+    "artifacts",
+    "terms",
+    "aieval",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

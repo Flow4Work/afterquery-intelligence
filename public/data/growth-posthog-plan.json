@@ -1,0 +1,61 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://experts.afterquery.com/apply/product-manager-expert",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "scenario_view",
+      "Expert opens a scenario in the authoring console",
+      "client",
+      "scenario_id,domain,phase"
+    ],
+    [
+      "scenario_draft_saved",
+      "First draft of a scenario saved",
+      "client",
+      "scenario_id,author_id,word_count"
+    ],
+    [
+      "reference_answer_saved",
+      "Reference answer saved with explicit tradeoff notes",
+      "client",
+      "scenario_id,has_cut_bet_section"
+    ],
+    [
+      "grading_session_start",
+      "Grader opens a model output for review",
+      "client",
+      "output_id,scenario_id,model_tag"
+    ],
+    [
+      "grade_submitted",
+      "Grade and written judgment notes submitted",
+      "server",
+      "output_id,score,note_length"
+    ],
+    [
+      "evasive_flag_raised",
+      "Grader flags a polished-but-evasive plan",
+      "server",
+      "output_id,flag_type"
+    ],
+    [
+      "peer_review_completed",
+      "Peer review returned on a draft",
+      "server",
+      "scenario_id,verdict,review_lag_hours"
+    ],
+    [
+      "scenario_accepted",
+      "Scenario passes the review team and goes live",
+      "server",
+      "scenario_id,cycle_days,phase"
+    ],
+    [
+      "calibration_round_completed",
+      "Calibration deltas reconciled with the review team",
+      "server",
+      "round_id,delta_count"
+    ]
+  ]
+}

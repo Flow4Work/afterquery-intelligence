@@ -1,0 +1,2141 @@
+{
+  "reviews": [
+    {
+      "id": "tp-6b2168fa",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "0 star: AfterQuery, or as I call it, AfterDeath ☠️",
+      "titleI18n": [
+        "0 star: AfterQuery, or as I call it, AfterDeath ☠️",
+        "별 0개. 제 별명은 AfterDeath(죽음 이후)입니다"
+      ],
+      "summary": [
+        "A months-long expert reviewer says they have never dealt with a worse company and renames it AfterDeath.",
+        "수개월간 전문가 평가 업무를 했다며 지금까지 만난 최악의 회사라는 평가. 리뷰어는 회사를 AfterDeath로 부른다."
+      ],
+      "text": "A months-long expert reviewer says they have never dealt with a worse company and renames it AfterDeath.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b2168fa3593e7b21b45dda9",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2168fa3593e7b21b45dda9",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b20cd8e",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Permanently Banned After Simply Asking a Question",
+      "titleI18n": [
+        "Permanently Banned After Simply Asking a Question",
+        "질문 하나만 했을 뿐인데 영구 정지당했습니다"
+      ],
+      "summary": [
+        "After 10 approved Project Gold tasks, their account was permanently banned soon after they asked a question about the paused project.",
+        "Project Gold에서 승인된 태스크 10개를 끝냈는데, 중단된 프로젝트 관련 질문을 하고 얼마 지나지 않아 계정이 영구 정지되었다는 주장."
+      ],
+      "text": "After 10 approved Project Gold tasks, their account was permanently banned soon after they asked a question about the paused project.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b20cd8e2b833cd6bd7b147f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b20cd8e2b833cd6bd7b147f",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b1be208",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Constructive criticism led to Ban",
+      "titleI18n": [
+        "Constructive criticism led to Ban",
+        "건설적인 비판이 계정 정지로 이어졌습니다"
+      ],
+      "summary": [
+        "A Project Summit contributor says they were banned after objecting to pay dilution that assumed a 2-hour task actually took over 6 hours.",
+        "Project Summit 참여자가 실제로는 6시간 이상 걸리는 태스크를 2시간으로 간주해 단가를 낮춘 정책에 항의하다가 계정 정지를 당했다고 주장."
+      ],
+      "text": "A Project Summit contributor says they were banned after objecting to pay dilution that assumed a 2-hour task actually took over 6 hours.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b1be2080c4416c922e8f8f7",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1be2080c4416c922e8f8f7",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b12ecc3",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Identity verification issues ",
+      "titleI18n": [
+        "Identity verification issues ",
+        "신원 인증 문제"
+      ],
+      "summary": [
+        "A US citizen with a passport and driver license says AfterQuery repeatedly failed to verify their identity.",
+        "여권과 운전면허를 갖춘 미국 시민조차 AfterQuery의 신원 인증을 통과하지 못해 답답하다는 후기."
+      ],
+      "text": "A US citizen with a passport and driver license says AfterQuery repeatedly failed to verify their identity.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b12ecc350b40911dcaf5a45",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b12ecc350b40911dcaf5a45",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b05e071",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Six hours of unpaid assessments for a potential $20/hour opportunity",
+      "titleI18n": [
+        "Six hours of unpaid assessments for a potential $20/hour opportunity",
+        "시급 20달러짜리 자리를 위해 6시간 무급 평가를 했습니다"
+      ],
+      "summary": [
+        "They spent roughly six hours on unpaid assessments for a remote game-testing role and never received the work.",
+        "원격 게임 테스트 자리에 지원해 약 6시간의 무급 평가를 치렀지만 정작 실제 일은 시작하지 못했다는 후기."
+      ],
+      "text": "They spent roughly six hours on unpaid assessments for a remote game-testing role and never received the work.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b05e071d43de17be12d3867",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b05e071d43de17be12d3867",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b01daec",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Serious Concerns About Fairness, Transparency, Compensation, and Contributor Support",
+      "titleI18n": [
+        "Serious Concerns About Fairness, Transparency, Compensation, and Contributor Support",
+        "공정성, 투명성, 보상에 대한 심각한 우려"
+      ],
+      "summary": [
+        "A contributor raises serious concerns about evaluation fairness, communication, and compensation practices.",
+        "평가 공정성, 소통, 보상 관행 전반에 대해 심각한 의문을 제기한 기여자의 후기."
+      ],
+      "text": "A contributor raises serious concerns about evaluation fairness, communication, and compensation practices.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b01daecc115bd5b3bc795d9",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b01daecc115bd5b3bc795d9",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6afcb412",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This platform is a scam",
+      "titleI18n": [
+        "This platform is a scam",
+        "이 플랫폼은 사기입니다"
+      ],
+      "summary": [
+        "Tasks advertised as 15-20 minutes of work allegedly take hours each, making the promised earnings unrealistic.",
+        "15~20분이면 끝난다고 안내된 태스크가 실제로는 몇 시간씩 걸려 약속된 수입이 비현실적이라는 주장."
+      ],
+      "text": "Tasks advertised as 15-20 minutes of work allegedly take hours each, making the promised earnings unrealistic.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6afcb4122db7ccf2ef850981",
+      "listingUrl": "https://www.trustpilot.com/reviews/6afcb4122db7ccf2ef850981",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6af59e6a",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Faulty ID Verification System With No Option to Retry",
+      "titleI18n": [
+        "Faulty ID Verification System With No Option to Retry",
+        "재시도도 안 되는 고장 난 신원 인증 시스템"
+      ],
+      "summary": [
+        "After signing NDAs and submitting a license photo, the automated ID check failed with no option to retry, ending their application.",
+        "NDA 서명과 면허 사진 제출까지 마쳤는데 자동 신원 인증이 실패했고 재시도 버튼조차 없어 지원이 끝났다는 후기."
+      ],
+      "text": "After signing NDAs and submitting a license photo, the automated ID check failed with no option to retry, ending their application.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6af59e6a32784913b4b21ede",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af59e6a32784913b4b21ede",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b10ed9e",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Account terminated with no specific reason given",
+      "titleI18n": [
+        "Account terminated with no specific reason given",
+        "구체적인 사유 없이 계정이 해지되었습니다"
+      ],
+      "summary": [
+        "A Summit reviewer says they were permanently terminated for an unspecified confirmed violation, with pending payments possibly withheld.",
+        "확인된 위반이라는 문구만으로 위반 내용을 밝히지 않은 채 계정이 영구 해지되었고, 미지급금도 보류될 수 있다는 통지를 받았다는 후기."
+      ],
+      "text": "A Summit reviewer says they were permanently terminated for an unspecified confirmed violation, with pending payments possibly withheld.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b10ed9e22eecd9060facbbc",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b10ed9e22eecd9060facbbc",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b03a549",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-11-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "It was extremely hard to register and...",
+      "titleI18n": [
+        "It was extremely hard to register and...",
+        "가입과 신원 인증이 극도로 어려웠습니다"
+      ],
+      "summary": [
+        "Registration and identity verification were so difficult that they had to contact support and wait 24 hours.",
+        "가입과 신원 인증 단계가 너무 어려워 지원팀에 문의하고 24시간을 기다려야 했다는 불만."
+      ],
+      "text": "Registration and identity verification were so difficult that they had to contact support and wait 24 hours.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b03a54919a5d5ef21a7b044",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b03a54919a5d5ef21a7b044",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6afc4df6",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-11-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The earnings are good but takes too...",
+      "titleI18n": [
+        "The earnings are good but takes too...",
+        "수익은 좋지만 받는 데 너무 오래 걸립니다"
+      ],
+      "summary": [
+        "Earnings are described as good, but payouts take too long and the reviewer doubts the platform is worth it.",
+        "수익 자체는 괜찮다는 평가지만 지급이 너무 느려 값어치가 있는지 의문스럽다는 중간 평."
+      ],
+      "text": "Earnings are described as good, but payouts take too long and the reviewer doubts the platform is worth it.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6afc4df6f76982a784fb9166",
+      "listingUrl": "https://www.trustpilot.com/reviews/6afc4df6f76982a784fb9166",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6af6a346",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-11-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "You have to mainly have a degree to get...",
+      "titleI18n": [
+        "You have to mainly have a degree to get...",
+        "공고 대부분을 보려면 학위가 있어야 합니다"
+      ],
+      "summary": [
+        "Most listed jobs effectively require a degree, which limits access for non-degree applicants.",
+        "올라오는 일자리 대부분이 사실상 학위를 요구해 학위가 없으면 지원 자체가 어렵다는 지적."
+      ],
+      "text": "Most listed jobs effectively require a degree, which limits access for non-degree applicants.",
+      "topic": "eligibility",
+      "url": "https://www.trustpilot.com/reviews/6af6a3460d83bde7ea0f7f7d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af6a3460d83bde7ea0f7f7d",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b0fc18a",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-12-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The list of remote opportunities is...",
+      "titleI18n": [
+        "The list of remote opportunities is...",
+        "원격 기회 목록이 너무 길어서 부담스럽습니다"
+      ],
+      "summary": [
+        "The long, unfiltered list of remote openings feels overwhelming, and the reviewer asks for narrowing filters.",
+        "원격 일자리 목록이 필터 없이 너무 길게 나열되어 탐색이 힘들다는 평. 필터 기능을 요청."
+      ],
+      "text": "The long, unfiltered list of remote openings feels overwhelming, and the reviewer asks for narrowing filters.",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6b0fc18ad00000aec470f6f4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0fc18ad00000aec470f6f4",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6afe1bc1",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-11-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "They have a large quantity of jobs...",
+      "titleI18n": [
+        "They have a large quantity of jobs...",
+        "공고 수는 많지만 저와는 안 맞았습니다"
+      ],
+      "summary": [
+        "Many jobs are listed, but the site was not a fit for this reviewer though it may help others.",
+        "일자리 수는 많지만 정작 본인에게는 맞는 일이 없었다는 중립적 평가. 다른 사람에게는 도움이 될 수 있다고 봄."
+      ],
+      "text": "Many jobs are listed, but the site was not a fit for this reviewer though it may help others.",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6afe1bc182700ab4903f7da2",
+      "listingUrl": "https://www.trustpilot.com/reviews/6afe1bc182700ab4903f7da2",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6af8d20f",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-11-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "First impressions ",
+      "titleI18n": [
+        "First impressions ",
+        "첫인상 - 무례한 상담원을 만났습니다"
+      ],
+      "summary": [
+        "Their first support contact about a profile question met what they call the rudest employee they have seen in a while.",
+        "프로필 작성 중 문의했는데, 만난 지원 직원이 오랜만에 본 최악으로 무례한 사람이었다는 첫인상 후기."
+      ],
+      "text": "Their first support contact about a profile question met what they call the rudest employee they have seen in a while.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6af8d20f0ed5a62e32bbdd2c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af8d20f0ed5a62e32bbdd2c",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b0743da",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 4,
+      "date": "2026-11-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "AfterQuery Expert is a unique AI-training platform for Experts!",
+      "titleI18n": [
+        "AfterQuery Expert is a unique AI-training platform for Experts!",
+        "전문가를 위한 독특한 AI 학습 플랫폼"
+      ],
+      "summary": [
+        "An easy, straightforward sign-up impressed them, though they still have to take the assessment.",
+        "가입 절차가 쉽고 직관적이라 인상적이었다는 초기 후기. 아직 평가는 치러야 함."
+      ],
+      "text": "An easy, straightforward sign-up impressed them, though they still have to take the assessment.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b0743da49911f115f44e8b6",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0743da49911f115f44e8b6",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b0742b0",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 4,
+      "date": "2026-11-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Variety of Opportunities to Try",
+      "titleI18n": [
+        "Variety of Opportunities to Try",
+        "시도해 볼 수 있는 기회가 다양합니다"
+      ],
+      "summary": [
+        "Compared with other AI work sites, they find the opportunities clearly laid out and easy to find.",
+        "다른 AI 업무 사이트에 비해 기회가 명확하게 정리되어 찾기 쉽다는 평가."
+      ],
+      "text": "Compared with other AI work sites, they find the opportunities clearly laid out and easy to find.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b0742b0430bb83bb67c8fcc",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0742b0430bb83bb67c8fcc",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6af87604",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 4,
+      "date": "2026-11-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The platform is user-friendly",
+      "titleI18n": [
+        "The platform is user-friendly",
+        "사용자 친화적이지만 학위 요구가 많습니다"
+      ],
+      "summary": [
+        "The platform is user-friendly, but a significant number of positions require advanced degrees like a bachelor.",
+        "플랫폼은 쓰기 편리하지만 상당수 포지션이 학사 이상의 학위를 요구한다는 지적."
+      ],
+      "text": "The platform is user-friendly, but a significant number of positions require advanced degrees like a bachelor.",
+      "topic": "eligibility",
+      "url": "https://www.trustpilot.com/reviews/6af876046b37607c153fcfa7",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af876046b37607c153fcfa7",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6af4d5ba",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 4,
+      "date": "2026-11-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "What made this experience great was the...",
+      "titleI18n": [
+        "What made this experience great was the...",
+        "가이드가 훌륭했던 경험"
+      ],
+      "summary": [
+        "A step-by-step guide covered sign-up, onboarding, payment setup, and assessments for each opportunity.",
+        "가입부터 온보딩, 결제 설정, 각 기회의 평가까지 단계별로 안내해 주는 가이드가 좋았다는 후기."
+      ],
+      "text": "A step-by-step guide covered sign-up, onboarding, payment setup, and assessments for each opportunity.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6af4d5bac73d0b7cbcefc415",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af4d5bac73d0b7cbcefc415",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6afa2cbe",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 4,
+      "date": "2026-11-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "User friendly although payment...",
+      "titleI18n": [
+        "User friendly although payment...",
+        "편리하지만 결제 정보는 혼란스럽습니다"
+      ],
+      "summary": [
+        "The platform is user-friendly, although payment information was confusing.",
+        "사용은 편리하지만 결제 관련 정보가 혼란스러웠다는 평."
+      ],
+      "text": "The platform is user-friendly, although payment information was confusing.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6afa2cbe56e7b2a454f079a5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6afa2cbe56e7b2a454f079a5",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6af65f2e",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 4,
+      "date": "2026-11-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The response I got from the support...",
+      "titleI18n": [
+        "The response I got from the support...",
+        "지원팀의 응답에 만족합니다"
+      ],
+      "summary": [
+        "The responses they received from the support team were satisfying.",
+        "지원팀의 응답에 만족했다는 짧은 긍정 후기."
+      ],
+      "text": "The responses they received from the support team were satisfying.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6af65f2e52cf517f965d4704",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af65f2e52cf517f965d4704",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b24edd1",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Onboarding was easy and finding my...",
+      "titleI18n": [
+        "Onboarding was easy and finding my...",
+        "온보딩이 쉽고 제 프로필을 찾기도 간단했습니다"
+      ],
+      "summary": [
+        "Onboarding was easy and finding their profile was simple.",
+        "온보딩이 쉬웠고 내 프로필 찾기도 간단했다는 짧은 후기."
+      ],
+      "text": "Onboarding was easy and finding their profile was simple.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b24edd13ef542aa92e04564",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b24edd13ef542aa92e04564",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b07e0c0",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Easy navigation",
+      "titleI18n": [
+        "Easy navigation",
+        "탐색이 쉽습니다"
+      ],
+      "summary": [
+        "Easy navigation with many tasks and jobs to choose from across skill levels.",
+        "다양한 난이도의 태스크와 일자리가 많고 탐색이 쉽다는 후기."
+      ],
+      "text": "Easy navigation with many tasks and jobs to choose from across skill levels.",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6b07e0c0cc6c791b09113b92",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b07e0c0cc6c791b09113b92",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6b00bd89",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Very great opportunity to earn some...",
+      "titleI18n": [
+        "Very great opportunity to earn some...",
+        "부수입을 벌기에 아주 좋은 기회"
+      ],
+      "summary": [
+        "A simple sign-up and quick payouts make it a good side-income opportunity.",
+        "가입이 간단하고 지급도 빨라 부수입 용도로 좋다는 평."
+      ],
+      "text": "A simple sign-up and quick payouts make it a good side-income opportunity.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b00bd8901adc36da2fcb592",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b00bd8901adc36da2fcb592",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6af27793",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Fair pay and transparent, supportive project leads",
+      "titleI18n": [
+        "Fair pay and transparent, supportive project leads",
+        "공정한 보수, 투명하고 지지적인 프로젝트 리드"
+      ],
+      "summary": [
+        "On Project Seer the pay was fair and arrived as promised, with supportive project leads.",
+        "Project Seer 프로젝트에서 보수가 약속대로 지급되었고 프로젝트 리드의 지원이 좋았다는 후기."
+      ],
+      "text": "On Project Seer the pay was fair and arrived as promised, with supportive project leads.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6af27793b9ac000bf7206dff",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af27793b9ac000bf7206dff",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6af8eb1f",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great Experience Working with AfterQuery",
+      "titleI18n": [
+        "Great Experience Working with AfterQuery",
+        "AfterQuery와 함께 일한 좋은 경험"
+      ],
+      "summary": [
+        "Several projects gave them opportunities to work on interesting contributions, with a positive overall experience.",
+        "여러 프로젝트에 참여하며 흥미로운 작업을 할 기회를 얻어 전반적으로 긍정적이라는 후기."
+      ],
+      "text": "Several projects gave them opportunities to work on interesting contributions, with a positive overall experience.",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6af8eb1f3c0bc828d8ca72d3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af8eb1f3c0bc828d8ca72d3",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6af70bd1",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Very good experience and the payment...",
+      "titleI18n": [
+        "Very good experience and the payment...",
+        "아주 좋은 경험, 지급도 항상 정확했습니다"
+      ],
+      "summary": [
+        "A very good experience with payments always correct.",
+        "경험이 아주 좋았고 지급도 항상 정확했다는 평."
+      ],
+      "text": "A very good experience with payments always correct.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6af70bd1caf3f625ca9b9076",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af70bd1caf3f625ca9b9076",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6af6094c",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great platform with good pay",
+      "titleI18n": [
+        "Great platform with good pay",
+        "보수가 좋은 훌륭한 플랫폼"
+      ],
+      "summary": [
+        "Good pay, interesting projects, and a platform that is pretty easy to use.",
+        "보수가 좋고 프로젝트가 흥미로우며 사용이 비교적 간편하다는 후기."
+      ],
+      "text": "Good pay, interesting projects, and a platform that is pretty easy to use.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6af6094cb715af87c7dc7f54",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af6094cb715af87c7dc7f54",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-6af4c2d0",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "My experience with Summit and Crown",
+      "titleI18n": [
+        "My experience with Summit and Crown",
+        "Summit과 Crown 프로젝트 참여 소감"
+      ],
+      "summary": [
+        "They appreciate contributing to AI evaluation on Project Summit and Project Crown and the team invitation.",
+        "Project Summit과 Crown에서 AI 평가에 기여할 기회와 팀의 초대에 감사한다는 후기."
+      ],
+      "text": "They appreciate contributing to AI evaluation on Project Summit and Project Crown and the team invitation.",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6af4c2d079217aceec676267",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af4c2d079217aceec676267",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "g2-rahulg-20261020",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "G2",
+      "rating": 4,
+      "date": "2026-10-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Expert-Guided AI Evaluations That Pinpoint Where Models Fail",
+      "titleI18n": [
+        "Expert-Guided AI Evaluations That Pinpoint Where Models Fail",
+        "모델이 어디서 실패하는지 짚어주는 전문가 주도 AI 평가"
+      ],
+      "summary": [
+        "A senior product manager at an enterprise praises expert-guided evaluations that pinpoint where models fail.",
+        "대기업 소속 시니어 프로덕트 매니저가 모델 실패 지점을 정확히 짚어주는 전문가 주도 평가를 높이 평가."
+      ],
+      "text": "A senior product manager at an enterprise praises expert-guided evaluations that pinpoint where models fail.",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "listingUrl": "https://www.g2.com/products/afterquery/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "g2-ankitm-20261020",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "G2",
+      "rating": 4,
+      "date": "2026-10-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Helpful platform for evaluating and improving model training data",
+      "titleI18n": [
+        "Helpful platform for evaluating and improving model training data",
+        "모델 학습 데이터 평가와 개선에 유용한 플랫폼"
+      ],
+      "summary": [
+        "A junior Node.js developer finds the platform helpful for evaluating and improving model training data.",
+        "주니어 Node.js 개발자가 모델 학습 데이터를 평가하고 개선하는 데 유용하다고 평가."
+      ],
+      "text": "A junior Node.js developer finds the platform helpful for evaluating and improving model training data.",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "listingUrl": "https://www.g2.com/products/afterquery/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "g2-betaniag-20261019",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "G2",
+      "rating": 5,
+      "date": "2026-10-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Fast Queries and Smooth Performance on Large Datasets",
+      "titleI18n": [
+        "Fast Queries and Smooth Performance on Large Datasets",
+        "대용량 데이터셋에서도 빠른 쿼리와 매끄러운 성능"
+      ],
+      "summary": [
+        "Fast queries and smooth performance even on large datasets.",
+        "대용량 데이터셋에서도 쿼리가 빠르고 성능이 매끄럽다는 평."
+      ],
+      "text": "Fast queries and smooth performance even on large datasets.",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "listingUrl": "https://www.g2.com/products/afterquery/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "g2-housseini-20261023",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "G2",
+      "rating": 4,
+      "date": "2026-10-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "AfterQuery: Flexible Remote Assignments to Enhance Your Skills",
+      "titleI18n": [
+        "AfterQuery: Flexible Remote Assignments to Enhance Your Skills",
+        "실력을 키울 수 있는 유연한 원격 과제"
+      ],
+      "summary": [
+        "Flexible remote assignments that help sharpen skills (AI translated from French).",
+        "실력 향상에 도움이 되는 유연한 원격 과제라는 평(프랑스어 원문, AI 번역 표시)."
+      ],
+      "text": "Flexible remote assignments that help sharpen skills (AI translated from French).",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "listingUrl": "https://www.g2.com/products/afterquery/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "g2-darwynm-20261016",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "G2",
+      "rating": 5,
+      "date": "2026-10-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Cuts Data Lookup Time with Fast, Plain-Language Queries",
+      "titleI18n": [
+        "Cuts Data Lookup Time with Fast, Plain-Language Queries",
+        "평문 쿼리로 자료 조회 시간을 대폭 단축"
+      ],
+      "summary": [
+        "Plain-language queries cut data lookup time significantly (AI translated).",
+        "평문 쿼리 덕분에 자료 조회 시간이 크게 줄었다는 평(AI 번역 표시)."
+      ],
+      "text": "Plain-language queries cut data lookup time significantly (AI translated).",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "listingUrl": "https://www.g2.com/products/afterquery/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "g2-osmanb-20261020",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "G2",
+      "rating": 5,
+      "date": "2026-10-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "AfterQuery simplifies data analysis with powerful AI capabilities.",
+      "titleI18n": [
+        "AfterQuery simplifies data analysis with powerful AI capabilities.",
+        "강력한 AI 기능으로 데이터 분석을 단순화"
+      ],
+      "summary": [
+        "The platform simplifies data analysis with powerful AI capabilities.",
+        "강력한 AI 기능 덕분에 데이터 분석이 한결 쉬워졌다는 평."
+      ],
+      "text": "The platform simplifies data analysis with powerful AI capabilities.",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "listingUrl": "https://www.g2.com/products/afterquery/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "g2-tusharp-20261104",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "G2",
+      "rating": 5,
+      "date": "2026-11-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "High Pay, Engaging Work, and a Flexible Remote Schedule",
+      "titleI18n": [
+        "High Pay, Engaging Work, and a Flexible Remote Schedule",
+        "높은 보수, 흥미로운 일, 유연한 원격 일정"
+      ],
+      "summary": [
+        "High pay, engaging work, and a flexible remote schedule.",
+        "보수가 높고 일이 흥미로우며 원격 근무 일정이 유연하다는 평."
+      ],
+      "text": "High pay, engaging work, and a flexible remote schedule.",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "listingUrl": "https://www.g2.com/products/afterquery/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "g2-pranjals-20261025",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "G2",
+      "rating": 5,
+      "date": "2026-10-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "AfterQuery Validates Its Own Data—Benchmark-Driven, Research-Lab Quality",
+      "titleI18n": [
+        "AfterQuery Validates Its Own Data—Benchmark-Driven, Research-Lab Quality",
+        "벤치마크 기반으로 검증되는 연구실 수준의 데이터"
+      ],
+      "summary": [
+        "The reviewer sees the data as benchmark-driven and validated at research-lab quality.",
+        "자사 데이터가 벤치마크로 검증되어 연구실 수준이라고 평가."
+      ],
+      "text": "The reviewer sees the data as benchmark-driven and validated at research-lab quality.",
+      "topic": "trust",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "listingUrl": "https://www.g2.com/products/afterquery/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "g2-muskanr-20261023",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "G2",
+      "rating": 4,
+      "date": "2026-10-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "AfterQuery Speeds Up Analytics with Clear Query Plan Visuals and Smart Optimization",
+      "titleI18n": [
+        "AfterQuery Speeds Up Analytics with Clear Query Plan Visuals and Smart Optimization",
+        "쿼리 플랜 시각화와 스마트 최적화로 분석 가속"
+      ],
+      "summary": [
+        "Clear query-plan visuals and smart optimization speed up analytics work.",
+        "명확한 쿼리 플랜 시각화와 스마트 최적화가 분석 속도를 높인다는 평."
+      ],
+      "text": "Clear query-plan visuals and smart optimization speed up analytics work.",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "listingUrl": "https://www.g2.com/products/afterquery/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "g2-savinh-20261022",
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "G2",
+      "rating": 5,
+      "date": "2026-10-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "AfterQuery Quickly Turns Complex Data Into Clear, Plain-Language Insights",
+      "titleI18n": [
+        "AfterQuery Quickly Turns Complex Data Into Clear, Plain-Language Insights",
+        "복잡한 데이터를 이해하기 쉬운 인사이트로 빠르게 전환"
+      ],
+      "summary": [
+        "Complex data turns quickly into clear, plain-language insights.",
+        "복잡한 데이터가 빠르게 누구나 이해할 수 있는 인사이트로 바뀐다는 평."
+      ],
+      "text": "Complex data turns quickly into clear, plain-language insights.",
+      "topic": "value",
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "listingUrl": "https://www.g2.com/products/afterquery/reviews",
+      "collectedAt": "2026-12-21"
+    }
+  ],
+  "ratings": [
+    {
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "reviewCount": 166,
+      "url": "https://www.trustpilot.com/review/afterquery.com",
+      "collectedAt": "2026-12-21",
+      "distribution": {
+        "1": 30.1,
+        "2": 13.9,
+        "3": 14.5,
+        "4": 16.9,
+        "5": 24.7
+      },
+      "notes": "Page titled \"AfterQuery Experts Reviews\", category Recruitment Service (primary). Displayed TrustScore 3.0 with 166 reviews (166 in last 12 months) on 2026-12-21. Profile claimed 2026-07-27 (displayed \"Claimed profile, Jul 2026\"). Exact star counts from page data: 1-star 50, 2-star 23, 3-star 24, 4-star 28, 5-star 41. Company has replied to 0 of 72 negative reviews. Contact email on profile: support@afterquery.com. AI review summary on page: easy navigation and on-time payment for approved tasks vs slow review times, delayed payouts, long waits for new tasks, and poor communication. Earlier Dec-2026 search-index snapshots showed TrustScore 3.1 at 158 and 3.2 at 166 reviews; score has drifted down as negative reviews accumulated."
+    },
+    {
+      "companyId": "afterquery",
+      "company": "AfterQuery",
+      "platform": "G2",
+      "rating": 4.3,
+      "reviewCount": 34,
+      "url": "https://www.g2.com/products/afterquery/reviews",
+      "collectedAt": "2026-12-21",
+      "distribution": {
+        "1": 0,
+        "2": 2.9,
+        "3": 0,
+        "4": 50,
+        "5": 47.1
+      },
+      "notes": "Category: Emerging AI Software (product page); seller page g2.com/sellers/afterquery shows 2 profiles/2 categories incl. Job Board and \"serving customers since 2025\". Product profile displays \"Unclaimed Profile\" while seller page exists. Exact counts: 5-star 16, 4-star 17, 3-star 0, 2-star 1, 1-star 0; all 34 reviews in last 12 months; last updated 2026-11-27. AI-generated pros/cons tags: Time-Saving Query Work (12), Reveals Model Failure Modes (9), Expert-Guided Training Data (9), Easy Data Access (8), Easy Daily Workflows (8); Hard To Learn (10), Documentation Lacks Detail (6), Pricing Details Are Unclear (5), Time-Consuming Dataset Setup (4), Results Need Manual Review (4). Caveat: the review mix is heterogeneous - some reviews describe the expert contractor platform (\"High Pay, Engaging Work\", \"Flexible Remote Assignments\") while others describe a plain-language data query/analysis product, so the G2 score mixes two product perceptions. Most reviews carry \"Source: G2 invite\" and many an \"Incentivized\" badge."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-21",
+  "officialSources": [
+    {
+      "url": "https://afterquery.com",
+      "type": "official website"
+    },
+    {
+      "url": "https://experts.afterquery.com/apply/product-manager-expert",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tp-outlier-ai-6b26fec8",
+      "companyId": "outlier-ai",
+      "company": "Outlier (Scale AI)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Account Unfairly deactivated without a clear explanation",
+      "titleI18n": [
+        "Account Unfairly deactivated without a clear explanation",
+        "명확한 설명 없이 계정이 부당하게 비활성화되었습니다"
+      ],
+      "summary": [
+        "A contributor says their account was permanently deactivated without explanation or disclosed evidence, with an appeal rejected.",
+        "증거 제시 없이 계정이 영구 비활성화되었고 이의 제기도 기각되었다는 주장."
+      ],
+      "text": "A contributor says their account was permanently deactivated without explanation or disclosed evidence, with an appeal rejected.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b26fec848414ac5e5db1615",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b26fec848414ac5e5db1615",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-outlier-ai-6b22eba7",
+      "companyId": "outlier-ai",
+      "company": "Outlier (Scale AI)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Referente aos tickets nº 5278081 e...",
+      "titleI18n": [
+        "Referente aos tickets nº 5278081 e...",
+        "수익을 묶어두고 요청에도 지급하지 않았습니다"
+      ],
+      "summary": [
+        "They say Outlier withheld earned pay despite repeated support requests via tickets.",
+        "티켓으로 여러 번 요청했는데도 번 수익을 지급하지 않았다는 불만."
+      ],
+      "text": "They say Outlier withheld earned pay despite repeated support requests via tickets.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b22eba70aaf938edea05e21",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b22eba70aaf938edea05e21",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-outlier-ai-6b1dc3a3",
+      "companyId": "outlier-ai",
+      "company": "Outlier (Scale AI)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "STAY AWAY FROM THIS PLATFORM",
+      "titleI18n": [
+        "STAY AWAY FROM THIS PLATFORM",
+        "이 플랫폼에서 멀리 떨어지세요. 지급일 전에 계정을 정지시킵니다"
+      ],
+      "summary": [
+        "A reviewer claims the platform bans workers right before payday to avoid paying.",
+        "지급일 직전에 워커 계정을 정지해 지급을 피한다는 주장."
+      ],
+      "text": "A reviewer claims the platform bans workers right before payday to avoid paying.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b1dc3a3bf7770f6eac5f72a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1dc3a3bf7770f6eac5f72a",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-outlier-ai-6b2455bf",
+      "companyId": "outlier-ai",
+      "company": "Outlier (Scale AI)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "POOR",
+      "titleI18n": [
+        "POOR",
+        "자동 신원 인증이 반려되고 최대 횟수 초과로 계정 잠김"
+      ],
+      "summary": [
+        "Their identity verification was rejected by the automated system and they were locked out after max attempts.",
+        "자동 신원 인증이 반려되고 재시도 한도 초과로 계정이 잠겼다는 불만."
+      ],
+      "text": "Their identity verification was rejected by the automated system and they were locked out after max attempts.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b2455bfdaf96f2e67c48320",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2455bfdaf96f2e67c48320",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-outlier-ai-6b23bf00",
+      "companyId": "outlier-ai",
+      "company": "Outlier (Scale AI)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The worst platform to work and worst support team.",
+      "titleI18n": [
+        "The worst platform to work and worst support team.",
+        "13년 경력자가 꼽은 최악의 플랫폼과 최악의 지원팀"
+      ],
+      "summary": [
+        "A 13-year professional says they get flagged for nothing right before payouts.",
+        "13년차 전문가가 사유 없이 플래그 처리당하며 지급 직전에 막힌다고 불만."
+      ],
+      "text": "A 13-year professional says they get flagged for nothing right before payouts.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b23bf0046468b338b25bd48",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b23bf0046468b338b25bd48",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-dataannotation-6b240220",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Earned balance held for 6 months with no usable payout option",
+      "titleI18n": [
+        "Earned balance held for 6 months with no usable payout option",
+        "6개월째 번 돈을 못 받고 있습니다 (터키, PayPal 불가)"
+      ],
+      "summary": [
+        "A contributor in Türkiye says their earned balance has been unpaid since June because PayPal is unavailable there.",
+        "터키는 PayPal을 쓸 수 없어 6월부터 번 돈을 받지 못하고 있다는 불만."
+      ],
+      "text": "A contributor in Türkiye says their earned balance has been unpaid since June because PayPal is unavailable there.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b240220c65a76ed4659dd22",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b240220c65a76ed4659dd22",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-dataannotation-6b1be245",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Account banned! Hours and hours of unpaid \"qualifications\".",
+      "titleI18n": [
+        "Account banned! Hours and hours of unpaid \"qualifications\".",
+        "계정 정지. 끝없는 무급 자격 시험에 수십 시간 소비"
+      ],
+      "summary": [
+        "They spent weeks on endless unpaid qualifications and believe the account was then banned.",
+        "무급 qualification에 수주 동안 시간을 쓴 뒤 계정이 정지되었다고 주장."
+      ],
+      "text": "They spent weeks on endless unpaid qualifications and believe the account was then banned.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b1be245d62e31b0ae13f52a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1be245d62e31b0ae13f52a",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-dataannotation-6b1eecf2",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible, Terrible, Terrible.",
+      "titleI18n": [
+        "Terrible, Terrible, Terrible.",
+        "온보딩 안내, 포털 디자인, 지원팀 모두 최악"
+      ],
+      "summary": [
+        "Onboarding instructions, portal design, and support are all described as terrible and over-complicated.",
+        "온보딩 안내부터 포털 디자인, 지원까지 모두 복잡하고 형편없다는 평."
+      ],
+      "text": "Onboarding instructions, portal design, and support are all described as terrible and over-complicated.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b1eecf278f3d3cf5775296a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1eecf278f3d3cf5775296a",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-dataannotation-6b1adfe8",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "DataAnnotation should be investigated and jailed",
+      "titleI18n": [
+        "DataAnnotation should be investigated and jailed",
+        "무료 평가 작업으로 회사 일을 시켜야 합니다"
+      ],
+      "summary": [
+        "They say the platform gets applicants to do real work for free through its assessment.",
+        "평가 단계에서 무급으로 실제 작업을 시킨다고 주장."
+      ],
+      "text": "They say the platform gets applicants to do real work for free through its assessment.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b1adfe820a0b4dc79c7ce22",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1adfe820a0b4dc79c7ce22",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-dataannotation-6b1a2aa6",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible work availablity",
+      "titleI18n": [
+        "Terrible work availablity",
+        "일거리 가용성이 형편없고 신뢰할 수 없음"
+      ],
+      "summary": [
+        "Terrible work availability; the platform is not reliable as an income source.",
+        "일거리가 거의 없어 수입원으로 믿을 수 없다는 평."
+      ],
+      "text": "Terrible work availability; the platform is not reliable as an income source.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b1a2aa698bcf1d950f163e8",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1a2aa698bcf1d950f163e8",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-alignerr-6b0dedbb",
+      "companyId": "alignerr",
+      "company": "Alignerr (Labelbox)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unpaid for more than USD 10,000 of...",
+      "titleI18n": [
+        "Unpaid for more than USD 10,000 of...",
+        "10,000달러 넘는 작업 대금을 받지 못했습니다"
+      ],
+      "summary": [
+        "A reviewer says they are owed more than USD 10,000 and was removed from projects before payment.",
+        "10,000달러 이상의 작업 대금을 받지 못한 채 프로젝트에서 제외되었다는 주장."
+      ],
+      "text": "A reviewer says they are owed more than USD 10,000 and was removed from projects before payment.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b0dedbb5b6d32a2670511c3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0dedbb5b6d32a2670511c3",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-alignerr-6b26bf5a",
+      "companyId": "alignerr",
+      "company": "Alignerr (Labelbox)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Scrooge did at least pay",
+      "titleI18n": [
+        "Scrooge did at least pay",
+        "크리스마스 연휴 전까지 지급이 밀려 있는 커뮤니티가 있습니다"
+      ],
+      "summary": [
+        "They describe a large community of unpaid workers across multiple projects right before the holidays.",
+        "연휴 직전 여러 프로젝트에서 지급을 못 받는 워커들이 많다고 주장."
+      ],
+      "text": "They describe a large community of unpaid workers across multiple projects right before the holidays.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b26bf5a285bc3a53d681708",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b26bf5a285bc3a53d681708",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-alignerr-6b27dabd",
+      "companyId": "alignerr",
+      "company": "Alignerr (Labelbox)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I made a profile",
+      "titleI18n": [
+        "I made a profile",
+        "인터뷰 합격, KYC 완료 후 한 달째 프로젝트 배정이 없습니다"
+      ],
+      "summary": [
+        "Qualified through interview and KYC, but no project assignment for over a month.",
+        "인터뷰와 KYC까지 마쳤는데 한 달 넘게 프로젝트를 배정받지 못했다는 불만."
+      ],
+      "text": "Qualified through interview and KYC, but no project assignment for over a month.",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6b27dabd932bf86d0eb49e90",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b27dabd932bf86d0eb49e90",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-alignerr-6b215909",
+      "companyId": "alignerr",
+      "company": "Alignerr (Labelbox)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Approved for coding projects, locked out by 8 disconnected tools and unpaid setup chaos",
+      "titleI18n": [
+        "Approved for coding projects, locked out by 8 disconnected tools and unpaid setup chaos",
+        "코딩 프로젝트 승인 후 8개의 별도 평가로 막힘"
+      ],
+      "summary": [
+        "Approved for coding projects, then locked out by eight disconnected further assessments; warns early 5-star reviews are posted right after the AI interview.",
+        "코딩 프로젝트 승인 후 별도 평가 8개로 다시 막혔으며, 초반 5점 리뷰는 AI 인터뷰 직후 작성된 것이라 경고."
+      ],
+      "text": "Approved for coding projects, then locked out by eight disconnected further assessments; warns early 5-star reviews are posted right after the AI interview.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b2159092a8af183bbfe9ed4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2159092a8af183bbfe9ed4",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-alignerr-6b047e8a",
+      "companyId": "alignerr",
+      "company": "Alignerr (Labelbox)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "AI Slop Company that is trying to steal your experience to train models",
+      "titleI18n": [
+        "AI Slop Company that is trying to steal your experience to train models",
+        "당신의 경험을 훔치려는 AI 슬롭 기업"
+      ],
+      "summary": [
+        "They call it an AI slop company that steals professional experience via AI interviews and screen access, doubting positive reviews.",
+        "AI 인터뷰와 화면 접근으로 전문가의 경험을 무료로 뜯어낸다고 비판하며 긍정 리뷰를 의심."
+      ],
+      "text": "They call it an AI slop company that steals professional experience via AI interviews and screen access, doubting positive reviews.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b047e8aa1f3436c663bd4ca",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b047e8aa1f3436c663bd4ca",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-turing-6b06dc25",
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Problem with payment",
+      "titleI18n": [
+        "Problem with payment",
+        "합의된 시급 30달러를 회사가 일방적으로 재계산했습니다"
+      ],
+      "summary": [
+        "A contractor says Turing recalculated their agreed hourly rate of $30 downward at payout.",
+        "계약된 시급 30달러를 지급 단계에서 회사가 일방적으로 재계산했다는 주장."
+      ],
+      "text": "A contractor says Turing recalculated their agreed hourly rate of $30 downward at payout.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b06dc25905ef90c464444f4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b06dc25905ef90c464444f4",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-turing-6af6e729",
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Appears to be a full-on scam",
+      "titleI18n": [
+        "Appears to be a full-on scam",
+        "계약서까지 있지만 아무도 응답하지 않습니다"
+      ],
+      "summary": [
+        "Hired with a contract in place, but no one responds to emails or Slack and work cannot start.",
+        "계약까지 체결됐지만 이메일과 슬랙에 응답이 없어 업무 시작이 불가능하다는 불만."
+      ],
+      "text": "Hired with a contract in place, but no one responds to emails or Slack and work cannot start.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6af6e7297bf57b811015dafa",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af6e7297bf57b811015dafa",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-turing-6b126725",
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Promises are not kept",
+      "titleI18n": [
+        "Promises are not kept",
+        "약속은 지켜지지 않습니다. 줌 세션 비용이 11월 지급분에 빠졌습니다"
+      ],
+      "summary": [
+        "Promised payment for Zoom sessions did not appear in the November payout.",
+        "지급이 약속된 줌 세션 비용이 11월 급여에 빠져 있다는 불만."
+      ],
+      "text": "Promised payment for Zoom sessions did not appear in the November payout.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b126725d38cf5b6b9c8e72b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b126725d38cf5b6b9c8e72b",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-turing-6aedb5d0",
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The site is clearly broken",
+      "titleI18n": [
+        "The site is clearly broken",
+        "사이트가 명백히 고장 났고 지원은 AI뿐입니다"
+      ],
+      "summary": [
+        "The site sends emails asking for assessments that do not exist, with zero human support.",
+        "존재하지 않는 평가를 하라고 이메일이 오고, 인간 지원은 없다는 불만."
+      ],
+      "text": "The site sends emails asking for assessments that do not exist, with zero human support.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6aedb5d0430c0055832bfee3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aedb5d0430c0055832bfee3",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-turing-6b1bd84a",
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "They advertise referral rewards, then reject your identity verification",
+      "titleI18n": [
+        "They advertise referral rewards, then reject your identity verification",
+        "추천 보상을 권유하더니 정작 제 신원을 반려했습니다"
+      ],
+      "summary": [
+        "They say Turing promotes referral rewards, then rejected their identity verification when claiming one.",
+        "추천 프로그램을 적극 홍보하면서 정작 보상 청구 시점에 신원 인증을 반려했다는 주장."
+      ],
+      "text": "They say Turing promotes referral rewards, then rejected their identity verification when claiming one.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b1bd84ac98e21e914d8a501",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1bd84ac98e21e914d8a501",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-mindrift-6b1964bd",
+      "companyId": "mindrift",
+      "company": "Mindrift (Toloka)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Be Warned, SCAM Company!",
+      "titleI18n": [
+        "Be Warned, SCAM Company!",
+        "몇 주씩 임금을 갈아두고 혹사시킵니다"
+      ],
+      "summary": [
+        "They describe sweatshop wages and weeks-long wage withholding over trivial objections.",
+        "혹사 수준의 단가에 사소한 사유로 몇 주씩 지급을 늦춘다는 주장."
+      ],
+      "text": "They describe sweatshop wages and weeks-long wage withholding over trivial objections.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b1964bdb545b3cb8f9eb3e4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1964bdb545b3cb8f9eb3e4",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-mindrift-6b2135a7",
+      "companyId": "mindrift",
+      "company": "Mindrift (Toloka)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I was told no tasks available 5 days...",
+      "titleI18n": [
+        "I was told no tasks available 5 days...",
+        "2개월 기다린 뒤 시작 5일 만에 일이 없다고 통보받았습니다"
+      ],
+      "summary": [
+        "Told no tasks were available just five days after finally starting, following almost two months of waiting.",
+        "거의 2개월을 기다린 뒤 시작하고 5일 만에 태스크가 없다고 통보받았다는 불만."
+      ],
+      "text": "Told no tasks were available just five days after finally starting, following almost two months of waiting.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b2135a77f6e239b8c906c5a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2135a77f6e239b8c906c5a",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-mindrift-6b20f24f",
+      "companyId": "mindrift",
+      "company": "Mindrift (Toloka)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "No jobs here",
+      "titleI18n": [
+        "No jobs here",
+        "돈을 많이 벌면 프로젝트에서 내보냅니다"
+      ],
+      "summary": [
+        "They claim that if you start making good money, you get offboarded from the project.",
+        "수입이 늘기 시작하면 프로젝트에서 내보낸다는 주장."
+      ],
+      "text": "They claim that if you start making good money, you get offboarded from the project.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b20f24f07d74700b996ce42",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b20f24f07d74700b996ce42",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-mindrift-6b20dada",
+      "companyId": "mindrift",
+      "company": "Mindrift (Toloka)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The communication was poor and the...",
+      "titleI18n": [
+        "The communication was poor and the...",
+        "소통이 나쁘고 연구가 안내보다 훨씬 오래 걸렸습니다"
+      ],
+      "summary": [
+        "Communication was poor and a three-day study stretched far longer than outlined.",
+        "소통이 나빴고 3일짜리로 안내된 연구가 훨씬 길어졌다는 불만."
+      ],
+      "text": "Communication was poor and a three-day study stretched far longer than outlined.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b20dadaf2f9a92ba25885bd",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b20dadaf2f9a92ba25885bd",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-mindrift-6b15966e",
+      "companyId": "mindrift",
+      "company": "Mindrift (Toloka)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Below third world pay..",
+      "titleI18n": [
+        "Below third world pay..",
+        "제3세계 임금보다도 낮습니다"
+      ],
+      "summary": [
+        "They describe the pay as below third-world levels.",
+        "단가가 제3세계 수준보다도 낮다는 비판."
+      ],
+      "text": "They describe the pay as below third-world levels.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b15966eebba721babb87b6b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b15966eebba721babb87b6b",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-prolific-6b247af6",
+      "companyId": "prolific",
+      "company": "Prolific",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "After a week I was blocked",
+      "titleI18n": [
+        "After a week I was blocked",
+        "일주일 만에 계정이 정지되고 반복되는 신원 인증 요구"
+      ],
+      "summary": [
+        "Their account was blocked after a week with repeated ID verification cycles.",
+        "가입 일주일 만에 계정이 막히고 신원 인증을 반복 요구받았다는 불만."
+      ],
+      "text": "Their account was blocked after a week with repeated ID verification cycles.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b247af6497c631d80c65182",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b247af6497c631d80c65182",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-prolific-6b28156e",
+      "companyId": "prolific",
+      "company": "Prolific",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Identity verification didn’t work",
+      "titleI18n": [
+        "Identity verification didn’t work",
+        "신원 인증이 안 되고 지원팀은 존재하지 않는 수준"
+      ],
+      "summary": [
+        "Identity verification did not work and support is described as non-existent.",
+        "신원 인증이 실패하고 지원 연락이 사실상 불가능하다는 불만."
+      ],
+      "text": "Identity verification did not work and support is described as non-existent.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b28156e825bbe381af99f81",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b28156e825bbe381af99f81",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-prolific-6b2188f1",
+      "companyId": "prolific",
+      "company": "Prolific",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Banned after two days with no clear...",
+      "titleI18n": [
+        "Banned after two days with no clear...",
+        "이틀 만에 명확한 사유 없이 정지당했습니다"
+      ],
+      "summary": [
+        "Banned after two days with no clear reason, after a month on the waitlist.",
+        "한 달 웨이팅 끝에 들어왔지만 이틀 만에 사유 불명으로 정지되었다는 불만."
+      ],
+      "text": "Banned after two days with no clear reason, after a month on the waitlist.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b2188f10b4c3cfb7fb0ff0a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2188f10b4c3cfb7fb0ff0a",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-prolific-6b20744b",
+      "companyId": "prolific",
+      "company": "Prolific",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Account permanently restricted by AI...",
+      "titleI18n": [
+        "Account permanently restricted by AI...",
+        "고장 난 설문 3건 탓에 AI 봇이 계정을 영구 제한했습니다"
+      ],
+      "summary": [
+        "They say an AI bot permanently restricted their account after three broken studies.",
+        "플랫폼 오류 설문 3건을 이유로 AI 봇이 계정을 영구 제한했다는 주장."
+      ],
+      "text": "They say an AI bot permanently restricted their account after three broken studies.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b20744b72c1bf944acdf31a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b20744b72c1bf944acdf31a",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-prolific-6b2833b1",
+      "companyId": "prolific",
+      "company": "Prolific",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "No Studies Received Since Account...",
+      "titleI18n": [
+        "No Studies Received Since Account...",
+        "가입 후 아무 설문도 받지 못했습니다"
+      ],
+      "summary": [
+        "No studies have been received since account creation despite matching demographics.",
+        "가입 후 자격이 맞음에도 단 하나의 설문도 배정받지 못했다는 불만."
+      ],
+      "text": "No studies have been received since account creation despite matching demographics.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b2833b11c24e0df6222c141",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2833b11c24e0df6222c141",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-oneforma-6b1350ae",
+      "companyId": "oneforma",
+      "company": "OneForma (Centific)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Scam company - They only want our IDs!",
+      "titleI18n": [
+        "Scam company - They only want our IDs!",
+        "신원 인증까지 마쳤는데 갑자기 수상한 활동으로 정지"
+      ],
+      "summary": [
+        "Their account was suspended for suspicious activity right after they had completed tests and ID verification.",
+        "테스트와 신원 인증을 마쳤는데 갑자기 수상한 활동을 이유로 계정이 정지되었다는 주장."
+      ],
+      "text": "Their account was suspended for suspicious activity right after they had completed tests and ID verification.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b1350aebf692e7fff20d370",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1350aebf692e7fff20d370",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-oneforma-6b10c61f",
+      "companyId": "oneforma",
+      "company": "OneForma (Centific)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The support is unhelpful, and features like the task invitation system haven't been working properly—especially lately",
+      "titleI18n": [
+        "The support is unhelpful, and features like the task invitation system haven't been working properly—especially lately",
+        "1,250달러를 벌었지만 정산에 문제가 있고 지원팀은 무력합니다"
+      ],
+      "summary": [
+        "They earned around 1,250 USD but hit payment problems and unhelpful support.",
+        "약 1,250달러를 벌었으나 정산에 문제가 생기고 지원팀이 도움이 되지 않았다는 불만."
+      ],
+      "text": "They earned around 1,250 USD but hit payment problems and unhelpful support.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b10c61f6f79374b3c1d0276",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b10c61f6f79374b3c1d0276",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-oneforma-6b05783e",
+      "companyId": "oneforma",
+      "company": "OneForma (Centific)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "the whole CS team is bull sh**",
+      "titleI18n": [
+        "the whole CS team is bull sh**",
+        "지급 예정이 있는 계정은 아무 설명 없이 닫아버립니다"
+      ],
+      "summary": [
+        "They claim the CS team closes any account that has payment pending, without clarification.",
+        "지급 예정이 있는 계정을 사유 없이 닫아버리고 문의는 무시한다는 주장."
+      ],
+      "text": "They claim the CS team closes any account that has payment pending, without clarification.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b05783ebabc659d9e2c1aad",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b05783ebabc659d9e2c1aad",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-oneforma-6b0f3f17",
+      "companyId": "oneforma",
+      "company": "OneForma (Centific)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Account deactivated with a generic email and no specific reason",
+      "titleI18n": [
+        "Account deactivated with a generic email and no specific reason",
+        "아버지 계정이 포괄적인 이메일 한 통으로 비활성화되었습니다"
+      ],
+      "summary": [
+        "A family member account was deactivated with a generic email citing inconsistent activity.",
+        "활동 비일관성을 이유로 한 포괄적 이메일만 받고 가족 계정이 비활성화되었다는 불만."
+      ],
+      "text": "A family member account was deactivated with a generic email citing inconsistent activity.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b0f3f17413cca39cf068e98",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0f3f17413cca39cf068e98",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-oneforma-6b103abe",
+      "companyId": "oneforma",
+      "company": "OneForma (Centific)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Impossible to complete my profile due...",
+      "titleI18n": [
+        "Impossible to complete my profile due...",
+        "웹사이트 버그 때문에 프로필 완성 자체가 불가능합니다"
+      ],
+      "summary": [
+        "Constant website bugs made it impossible to complete their profile and start working.",
+        "사이트 버그로 프로필 작성이 계속 실패해 시작조차 못 했다는 불만."
+      ],
+      "text": "Constant website bugs made it impossible to complete their profile and start working.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b103abe720a1d7731fbede2",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b103abe720a1d7731fbede2",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-mercor-6aed6f68",
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Bought the Required Computer, Then the Project Was Paused Before I Could StartAccepted an offer",
+      "titleI18n": [
+        "Bought the Required Computer, Then the Project Was Paused Before I Could StartAccepted an offer",
+        "요구된 컴퓨터를 사고 나서 프로젝트가 중단되었습니다"
+      ],
+      "summary": [
+        "They accepted an offer, bought the required computer, and the project was then paused.",
+        "오더를 수락하고 요구된 장비를 구입했는데 프로젝트가 곧 중단되었다는 불만."
+      ],
+      "text": "They accepted an offer, bought the required computer, and the project was then paused.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6aed6f68ffb8e878c407ae7e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aed6f68ffb8e878c407ae7e",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-mercor-6a57fd5e",
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This is a scam",
+      "titleI18n": [
+        "This is a scam",
+        "32시간을 무급으로 학습시켰습니다"
+      ],
+      "summary": [
+        "They say the platform expects unpaid training with little material; they put in 32 hours and were cut.",
+        "자재도 없이 무급 학습을 요구하며 32시간 투입 후 잘렸다는 주장."
+      ],
+      "text": "They say the platform expects unpaid training with little material; they put in 32 hours and were cut.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6a57fd5ee054bc9ccc2b1646",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a57fd5ee054bc9ccc2b1646",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-mercor-6aecea47",
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I did some trial work for this company...",
+      "titleI18n": [
+        "I did some trial work for this company...",
+        "체험 작업까지 했지만 아직 지급이 없습니다"
+      ],
+      "summary": [
+        "Trial work was completed through several stages but no pay has been sent yet.",
+        "여러 단계의 체험 작업을 마쳤는데도 지급이 없다는 불만."
+      ],
+      "text": "Trial work was completed through several stages but no pay has been sent yet.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6aecea47ae4c679275cb83d3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aecea47ae4c679275cb83d3",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "id": "tp-mercor-6a8ed45d",
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "My experience working on a project...",
+      "titleI18n": [
+        "My experience working on a project...",
+        "실시간 소통도 제대로 된 교육도 없었습니다"
+      ],
+      "summary": [
+        "A project via Mercor was extremely disappointing: no live communication or proper training.",
+        "실시간 소통과 제대로 된 교육 없이 프로젝트가 진행되어 실망했다는 후기."
+      ],
+      "text": "A project via Mercor was extremely disappointing: no live communication or proper training.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a8ed45d6d2aff6910e179cb",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8ed45d6d2aff6910e179cb",
+      "collectedAt": "2026-12-21"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "Trustpilot",
+      "rating": 2.2,
+      "reviewCount": 8,
+      "url": "https://www.trustpilot.com/review/mercor.com",
+      "collectedAt": "2026-12-21",
+      "notes": "Tiny sample (8 reviews, 7 one-star vs 1 five-star); profile claimed 2024-02-10; primary category Online Marketplace. Closest competitor type: hires experts for AI labs. Distribution: 1-star 7, 2-star 0, 3-star 0, 4-star 0, 5-star 1 of 8."
+    },
+    {
+      "companyId": "outlier-ai",
+      "company": "Outlier (Scale AI)",
+      "platform": "Trustpilot",
+      "rating": 3.8,
+      "reviewCount": 5858,
+      "url": "https://www.trustpilot.com/review/outlier.ai",
+      "collectedAt": "2026-12-21",
+      "notes": "Large contractor platform by Scale AI; primary category Web Collaboration Platform. Distribution: 1-star 1305, 2-star 149, 3-star 139, 4-star 739, 5-star 3526 of 5858."
+    },
+    {
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 3.7,
+      "reviewCount": 2010,
+      "url": "https://www.trustpilot.com/review/dataannotation.tech",
+      "collectedAt": "2026-12-21",
+      "notes": "Primary category not shown on profile. Distribution: 1-star 439, 2-star 40, 3-star 84, 4-star 373, 5-star 1074 of 2010."
+    },
+    {
+      "companyId": "alignerr",
+      "company": "Alignerr (Labelbox)",
+      "platform": "Trustpilot",
+      "rating": 4.5,
+      "reviewCount": 3241,
+      "url": "https://www.trustpilot.com/review/alignerr.com",
+      "collectedAt": "2026-12-21",
+      "notes": "Same primary category as AfterQuery Experts (Recruitment Service). Distribution: 1-star 306, 2-star 29, 3-star 30, 4-star 221, 5-star 2655 of 3241."
+    },
+    {
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 3.3,
+      "reviewCount": 239,
+      "url": "https://www.trustpilot.com/review/turing.com",
+      "collectedAt": "2026-12-21",
+      "notes": "Primary category Recruitment Service. Distribution: 1-star 61, 2-star 5, 3-star 6, 4-star 14, 5-star 153 of 239."
+    },
+    {
+      "companyId": "mindrift",
+      "company": "Mindrift (Toloka)",
+      "platform": "Trustpilot",
+      "rating": 3.8,
+      "reviewCount": 1464,
+      "url": "https://www.trustpilot.com/review/mindrift.ai",
+      "collectedAt": "2026-12-21",
+      "notes": "Primary category Web Collaboration Platform. Distribution: 1-star 322, 2-star 76, 3-star 108, 4-star 228, 5-star 730 of 1464."
+    },
+    {
+      "companyId": "prolific",
+      "company": "Prolific",
+      "platform": "Trustpilot",
+      "rating": 4.5,
+      "reviewCount": 16536,
+      "url": "https://www.trustpilot.com/review/prolific.com",
+      "collectedAt": "2026-12-21",
+      "notes": "Adjacent category (research participant marketplace); primary category Online Marketplace. Distribution: 1-star 1213, 2-star 281, 3-star 545, 4-star 1645, 5-star 12852 of 16536."
+    },
+    {
+      "companyId": "oneforma",
+      "company": "OneForma (Centific)",
+      "platform": "Trustpilot",
+      "rating": 2.1,
+      "reviewCount": 638,
+      "url": "https://www.trustpilot.com/review/oneforma.com",
+      "collectedAt": "2026-12-21",
+      "notes": "Data annotation platform; primary category Business and IT Consulting Agency. Distribution: 1-star 470, 2-star 40, 3-star 35, 4-star 32, 5-star 61 of 638."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-21",
+    "pages": [],
+    "counts": {
+      "outlier-ai": 5,
+      "dataannotation": 5,
+      "alignerr": 5,
+      "turing": 5,
+      "mindrift": 5,
+      "prolific": 5,
+      "oneforma": 5,
+      "mercor": 4
+    }
+  },
+  "brandLogos": {
+    "afterquery": "/brand/agent-mochi.webp",
+    "mercor": "",
+    "outlier-ai": "",
+    "dataannotation": "",
+    "alignerr": "",
+    "turing": "",
+    "mindrift": "",
+    "prolific": "",
+    "oneforma": ""
+  },
+  "names": {
+    "afterquery": "AfterQuery",
+    "mercor": "Mercor",
+    "outlier-ai": "Outlier (Scale AI)",
+    "dataannotation": "DataAnnotation",
+    "alignerr": "Alignerr (Labelbox)",
+    "turing": "Turing",
+    "mindrift": "Mindrift (Toloka)",
+    "prolific": "Prolific",
+    "oneforma": "OneForma (Centific)"
+  },
+  "profiles": {
+    "afterquery": {
+      "model": [
+        "AI training & evaluation data (expert data lab / data labeling)",
+        "AI 학습·평가 데이터 (전문가 데이터 랩 / 데이터 라벨링)"
+      ],
+      "price": [
+        "See website",
+        "웹사이트 참조"
+      ],
+      "priceUrl": "https://afterquery.com",
+      "difference": [
+        "AfterQuery is a YC-backed expert data lab that captures how domain experts reason and turns real professional work into evaluation and training data for frontier AI labs, and post-trains and deploys models and agents for enterprises.",
+        "AfterQuery는 도메인 전문가의 추론 과정을 포착해 실제 전문 업무를 프런티어 AI 연구소용 평가·학습 데이터로 전환하고, 기업 대상 포스트트레이닝·에이전트 배치까지 수행하는 YC 투자 전문가 데이터 랩이다."
+      ]
+    }
+  },
+  "ownId": "afterquery"
+}

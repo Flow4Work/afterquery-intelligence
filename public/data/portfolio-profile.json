@@ -1,0 +1,20 @@
+{
+  "brand": "AfterQuery",
+  "domain": "afterquery.com",
+  "markets": [
+    "US"
+  ],
+  "jobRole": "Product Manager Expert",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-21T11:48:45.324Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}
